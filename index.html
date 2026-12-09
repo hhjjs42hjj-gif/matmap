@@ -112,7 +112,7 @@ main{padding:24px;max-width:1200px;width:100%}
 <body>
 <header>
   <h1>Folkstyle Wrestling Technique Tree</h1>
-  <p>33 interconnected technique trees, two cradle video guides, 15 drill/progression levels, and a 17-week season curriculum. Use the Drills and Progressions menu to open each level.</p>
+  <p>29 interconnected technique trees, two cradle video guides, 15 drill/progression levels, and a 17-week season curriculum. Use the Drills and Progressions menu to open each level.</p>
 </header>
 <div class="layout">
 <nav id="nav">
@@ -1241,6 +1241,8 @@ const cradleVideoGuides = [{"n": 34, "title": "Shalles Cradles", "video": "HYezq
 sections.push(...cradleVideoGuides);
 const cradleTree = sections.find(s=>s.n===21);
 cradleTree.refs = [...new Set([...(cradleTree.refs||[]),34,35])];
+// Display numbers follow menu order; stable section IDs preserve saved links.
+sections.forEach((section,index)=>{section.displayNumber=index+1});
 const byNum = Object.fromEntries(sections.map(s=>[s.n,s]));
 const nav = document.getElementById('nav');
 const main = document.getElementById('main');
@@ -1647,7 +1649,7 @@ function updateSearch(){
     button.type='button';
     if(type==='skill'){
       button.dataset.go=item.n;
-      button.textContent=`Skill Tree ${item.n}: ${item.title}`;
+      button.textContent=`Skill Tree ${item.displayNumber}: ${item.title}`;
       button.addEventListener('click',e=>{
         e.preventDefault();
         e.stopPropagation();
@@ -1913,7 +1915,7 @@ function renderCradleGuide(g){
 
 sections.forEach((s,i)=>{
   const b=document.createElement('button');
-  b.textContent=`${s.n}. ${s.title}`;
+  b.textContent=`${s.displayNumber}. ${s.title}`;
   b.dataset.n=s.n;
   b.onclick=()=>show(s.n,true);
   skillSubmenu.appendChild(b);
@@ -1921,9 +1923,9 @@ sections.forEach((s,i)=>{
   const sec=document.createElement('section');
   sec.className='section'+(i===0?' active':'');
   sec.id=`section-${s.n}`;
-  const refLinks=(s.refs||[]).map(n=>`<a href="#section-${n}" data-go="${n}">${n}. ${byNum[n].title}</a>`).join('');
+  const refLinks=(s.refs||[]).map(n=>`<a href="#section-${n}" data-go="${n}">${byNum[n].displayNumber}. ${byNum[n].title}</a>`).join('');
   sec.innerHTML=`<div class="card">
-    <h2>${s.n}. ${s.title}${s.badge?`<span class="badge">${s.badge}</span>`:''}</h2>
+    <h2>${s.displayNumber}. ${s.title}${s.badge?`<span class="badge">${s.badge}</span>`:''}</h2>
     ${s.video ? renderCradleGuide(s) : `<div class="sub">Click any linked tree reference to jump to that related section.</div><div class="tree">${addTreeLinks(s.tree,s.n)}</div>`}
     ${s.coach?`<div class="coach">${s.coach}</div>`:''}
     ${refLinks?`<div class="links"><strong>Related trees:</strong><br>${refLinks}</div>`:''}
@@ -1954,7 +1956,7 @@ function show(n,push=false){
   document.querySelectorAll('nav button[data-week], nav button[data-curriculum]').forEach(x=>x.classList.remove('active'));
   skillMenu.classList.add('open');
   skillMenuButton.setAttribute('aria-expanded','true');
-  setCurrentSelection(`${n}. ${byNum[n].title}`);
+  setCurrentSelection(`${byNum[n].displayNumber}. ${byNum[n].title}`);
   const target=document.getElementById(`section-${n}`);
   if(target){revealTarget(target);if(push)history.pushState(null,'',`#section-${n}`)}
 }
