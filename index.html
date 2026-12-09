@@ -4,6 +4,10 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <title>Folkstyle Wrestling Technique Tree</title>
+<script>
+try { document.documentElement.dataset.view=localStorage.getItem('matmap-view') || (matchMedia('(max-width:800px)').matches?'phone':'monitor'); }
+catch { document.documentElement.dataset.view=matchMedia('(max-width:800px)').matches?'phone':'monitor'; }
+</script>
 <style>
 :root{--bg:#0d1117;--panel:#161b22;--panel2:#1f2630;--text:#f0f6fc;--muted:#9da7b3;--accent:#58a6ff;--line:#30363d;--good:#7ee787}
 *{box-sizing:border-box} body{margin:0;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--text)}
@@ -80,21 +84,10 @@ main{padding:24px;max-width:1200px;width:100%}
 .practice-card p{margin:6px 0;line-height:1.45}
 .practice-card .practice-live{color:var(--muted);font-size:13px}
 .phase-badge{display:inline-block;font-size:12px;padding:4px 8px;border:1px solid var(--line);border-radius:999px;background:var(--panel2);margin-bottom:10px}
-@media(max-width:800px){.curriculum-overview,.core6-grid{grid-template-columns:1fr}}
-@media(max-width:800px){.nav-group{grid-column:1/-1}.nav-submenu{grid-template-columns:1fr 1fr}.drill-table{display:block;overflow-x:auto}.drill-table th,.drill-table td{min-width:160px}}
 
-@media(max-width:800px){
-  header{position:relative;top:auto}
-  .layout{grid-template-columns:1fr}
-  nav{position:relative;top:auto;z-index:auto;height:auto;overflow:visible;border-right:none;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr;gap:8px;box-shadow:none;padding:12px}
-  .search-area{position:relative;top:auto;z-index:auto;background:var(--panel);padding:0;margin:0 0 8px}
-  .nav-group{margin:0 0 8px}
-  .nav-submenu{max-height:none;overflow:visible}
-  #current-selection{display:none!important}
-  main{padding:14px}
-  .section{scroll-margin-top:16px}
-  .section h2{font-size:23px}
-}
+
+
+
 
 .guide-jumps{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
 .guide-jumps a{padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel2);font-size:14px}
@@ -106,12 +99,72 @@ main{padding:24px;max-width:1200px;width:100%}
 .video-guide-table th[scope="row"]{width:21%;background:var(--bg);font-weight:650}
 .video-guide-table td:nth-child(3){width:38%}
 .video-guide-table td:nth-child(4){width:32%}
-@media(max-width:800px){.guide-group{scroll-margin-top:16px}.video-guide-table{display:table;min-width:700px}.video-guide-table td:first-child{min-width:75px}.video-guide-table th[scope="row"]{min-width:150px}}
+
+
+html{ -webkit-text-size-adjust:100%; text-size-adjust:100% }
+.layout,main,.card{min-width:0}
+.header-top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
+.view-switch{display:flex;gap:4px;flex-shrink:0;padding:4px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.view-switch button{font:inherit;font-size:14px;min-height:44px;padding:8px 14px;border:1px solid transparent;border-radius:8px;background:transparent;color:var(--muted);cursor:pointer}
+.view-switch button[aria-pressed="true"]{background:#17314f;border-color:var(--accent);color:var(--text)}
+.view-switch button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+html[data-view="monitor"] body{min-width:1050px}
+html[data-view="monitor"] nav{top:var(--header-height,104px);height:calc(100vh - var(--header-height,104px))}
+html[data-view="monitor"] .section,html[data-view="monitor"] .guide-group{scroll-margin-top:calc(var(--header-height,104px) + 12px)}
+html[data-view="phone"] body{width:100%;max-width:430px;margin:0 auto;font-size:17px;line-height:1.6}
+html[data-view="phone"] header{position:relative;padding:16px}
+html[data-view="phone"] .header-top{display:block}
+html[data-view="phone"] header h1{font-size:23px;line-height:1.25;margin-bottom:12px}
+html[data-view="phone"] header p{font-size:15px;line-height:1.5;margin-top:12px}
+html[data-view="phone"] .view-switch{width:max-content;max-width:100%}
+html[data-view="phone"] .view-switch button{font-size:16px}
+html[data-view="phone"] .layout{display:block;min-height:0}
+html[data-view="phone"] nav{position:relative;top:auto;height:auto;overflow:visible;padding:12px;border-right:0;border-bottom:1px solid var(--line)}
+html[data-view="phone"] .search-area{margin:0 0 12px}
+html[data-view="phone"] #tree-search{font-size:17px;min-height:48px}
+html[data-view="phone"] nav button{font-size:17px;min-height:48px;line-height:1.4}
+html[data-view="phone"] .nav-group{margin:0 0 8px}
+html[data-view="phone"] #search-results small{white-space:normal;font-size:14px}
+html[data-view="phone"] main{padding:12px 10px 110px;max-width:100%}
+html[data-view="phone"] .card{padding:16px 12px}
+html[data-view="phone"] .section,html[data-view="phone"] .guide-group{scroll-margin-top:12px}
+html[data-view="phone"] .section h2{font-size:25px;line-height:1.25;overflow-wrap:anywhere}
+html[data-view="phone"] .sub,html[data-view="phone"] .coach,html[data-view="phone"] .drill-note{font-size:16px;line-height:1.6}
+html[data-view="phone"] .tree{font-family:inherit;font-size:16px;line-height:1.65;padding:12px 8px;overflow:visible}
+html[data-view="phone"] .tree-line{width:100%;min-width:0;line-height:1.65;padding:3px 0}
+html[data-view="phone"] .tree-text{flex:1 1 auto;min-width:0;white-space:normal;overflow-wrap:anywhere}
+html[data-view="phone"] .tree-prefix{width:min(calc(var(--tree-depth)*.55rem),3.3rem);font-size:0;flex-shrink:0}
+html[data-view="phone"] .tree-prefix::after{content:'↳';font-size:15px;color:var(--muted)}
+html[data-view="phone"] .tree-line[data-empty="true"]{display:none}
+html[data-view="phone"] .tree-line[data-depth="0"] .tree-prefix::after{content:''}
+html[data-view="phone"] .guide-jumps{display:grid;gap:8px}
+html[data-view="phone"] .guide-jumps a,html[data-view="phone"] .links a{display:block;font-size:16px;padding:10px 12px;line-height:1.45}
+html[data-view="phone"] .curriculum-overview,html[data-view="phone"] .core6-grid{grid-template-columns:1fr}
+html[data-view="phone"] .practice-card,html[data-view="phone"] .practice-card .practice-live{font-size:16px;line-height:1.6}
+html[data-view="phone"] .guide-table-wrap{overflow:visible}
+html[data-view="phone"] .drill-table{display:block;width:100%;min-width:0;border:0;font-size:17px}
+html[data-view="phone"] .drill-table caption{display:block;padding-bottom:12px;line-height:1.5}
+html[data-view="phone"] .drill-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+html[data-view="phone"] .drill-table tbody{display:block;width:100%}
+html[data-view="phone"] .drill-table tbody tr{display:block;margin:0 0 16px;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+html[data-view="phone"] .drill-table tbody td,html[data-view="phone"] .drill-table tbody th{display:block;width:auto;min-width:0;max-width:100%;padding:8px 0;border:0;background:transparent;font-size:17px;line-height:1.6;white-space:normal;overflow-wrap:anywhere}
+html[data-view="phone"] .drill-table tbody td::before{content:attr(data-label);display:block;font-weight:700;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+html[data-view="phone"] .drill-table tbody th{font-size:19px;line-height:1.35;padding-top:0;color:var(--text)}
+html[data-view="phone"] .video-guide-table tbody td:first-child{font-weight:700;padding-top:0}
+html[data-view="phone"] .video-guide-table tbody td:first-child::before{display:none}
+html[data-view="phone"] .video-guide-table tbody td:first-child a{display:inline-block;min-height:44px;padding:8px 12px;margin:0 0 5px;border:1px solid var(--line);border-radius:8px;background:var(--panel2)}
+html[data-view="phone"] #top-button{right:max(14px,calc((100vw - 430px)/2 + 14px));bottom:calc(18px + env(safe-area-inset-bottom,0px));min-height:48px;font-size:16px}
+html[data-view="phone"] #collapse-button{display:none;right:max(14px,calc((100vw - 430px)/2 + 14px));bottom:calc(78px + env(safe-area-inset-bottom,0px));width:44px;height:44px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
 <header>
-  <h1>Folkstyle Wrestling Technique Tree</h1>
+  <div class="header-top"><h1>Folkstyle Wrestling Technique Tree</h1>
+  <div class="view-switch" role="group" aria-label="Reading view">
+    <button type="button" data-view-mode="monitor" aria-pressed="false">Monitor</button>
+    <button type="button" data-view-mode="phone" aria-pressed="false">iPhone</button>
+  </div></div>
   <p>29 interconnected technique trees, three video guides, 15 drill/progression levels, and a 17-week season curriculum. Use the Drills and Progressions menu to open each level.</p>
 </header>
 <div class="layout">
@@ -1254,7 +1307,7 @@ const topButton = document.getElementById('top-button');
 const collapseButton = document.getElementById('collapse-button');
 const currentSelection = document.getElementById('current-selection');
 topButton.addEventListener('click',()=>{
-  const searchArea=document.querySelector('.search-area');
+  const searchArea=document.querySelector(isMobileLayout()?'header':'.search-area');
   if(searchArea)searchArea.scrollIntoView({behavior:'smooth',block:'start'});
   else window.scrollTo({top:0,behavior:'smooth'});
 });
@@ -1745,7 +1798,7 @@ function addTreeLinks(text,currentTree=null){
     const m=line.match(/^([\s│├└─]*)(.*)$/);
     const prefix=m?m[1]:'';
     const body=m?m[2]:line;
-    return `<span class="tree-line"><span class="tree-prefix">${prefix}</span><span class="tree-text">${linkTreeKeywords(body,currentTree)}</span></span>`;
+    return `<span class="tree-line" data-depth="${Math.ceil(prefix.length/4)}" data-empty="${!body.trim()}" style="--tree-depth:${Math.ceil(prefix.length/4)}"><span class="tree-prefix">${prefix}</span><span class="tree-text">${linkTreeKeywords(body,currentTree)}</span></span>`;
   }).join('');
 }
 
@@ -1936,11 +1989,12 @@ sections.forEach((s,i)=>{
 });
 
 function isMobileLayout(){
-  return window.matchMedia('(max-width:800px)').matches;
+  return document.documentElement.dataset.view==='phone';
 }
 function revealTarget(target){
   if(!target) return;
   target.classList.add('active');
+  if(isMobileLayout())collapseReadingMenus();
   target.scrollIntoView({behavior:'smooth',block:'start'});
 }
 
@@ -2001,6 +2055,40 @@ document.addEventListener('click',e=>{
   const a=e.target.closest('[data-go]');
   if(a){e.preventDefault();show(Number(a.dataset.go),true)}
 });
+
+function collapseReadingMenus(){
+  [skillMenu,drillMenu,curriculumMenu].forEach(menu=>menu.classList.remove('open'));
+  [skillMenuButton,drillMenuButton,curriculumMenuButton].forEach(button=>button.setAttribute('aria-expanded','false'));
+}
+function applyReadingView(mode,save=false){
+  document.documentElement.dataset.view=mode;
+  document.querySelectorAll('[data-view-mode]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.viewMode===mode)));
+  topButton.textContent=mode==='phone'?'Browse':'Top';
+  topButton.setAttribute('aria-label',mode==='phone'?'Back to view controls and search':'Back to search');
+  if(mode==='phone')collapseReadingMenus();
+  if(save){try{localStorage.setItem('matmap-view',mode)}catch{}}
+}
+document.querySelectorAll('[data-view-mode]').forEach(button=>button.addEventListener('click',()=>applyReadingView(button.dataset.viewMode,true)));
+new ResizeObserver(entries=>{document.documentElement.style.setProperty('--header-height',entries[0].target.getBoundingClientRect().height+'px')}).observe(document.querySelector('header'));
+const readingViewport=matchMedia('(max-width:800px)');
+readingViewport.addEventListener('change',()=>{
+  let saved;try{saved=localStorage.getItem('matmap-view')}catch{}
+  if(!saved)applyReadingView(readingViewport.matches?'phone':'monitor');
+});
+document.querySelectorAll('.drill-table').forEach(table=>{
+  table.setAttribute('role','table');
+  const labels=Array.from(table.querySelectorAll('thead th'),cell=>cell.textContent);
+  table.querySelectorAll('thead,tbody').forEach(group=>group.setAttribute('role','rowgroup'));
+  table.querySelectorAll('tr').forEach(row=>{
+    row.setAttribute('role','row');
+    Array.from(row.children).forEach((cell,i)=>{
+      cell.setAttribute('role',cell.tagName==='TH'?(row.closest('thead')?'columnheader':'rowheader'):'cell');
+      if(row.closest('tbody'))cell.dataset.label=labels[i]||'';
+    });
+  });
+});
+applyReadingView(document.documentElement.dataset.view==='phone'?'phone':'monitor');
+
 window.addEventListener('popstate',()=>{
   const guide=location.hash.match(/^#guide-(34|35|36)-/);
   if(guide){show(Number(guide[1]),false);document.querySelector(location.hash)?.scrollIntoView();return}
