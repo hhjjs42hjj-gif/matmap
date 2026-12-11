@@ -166,7 +166,7 @@ html[data-view="phone"] #collapse-button{display:none;right:max(14px,calc((100vw
     <button type="button" data-view-mode="monitor" aria-pressed="false">Monitor</button>
     <button type="button" data-view-mode="phone" aria-pressed="false">iPhone</button>
   </div></div>
-  <p>29 interconnected technique trees, four video guides, 15 drill/progression levels, and a 17-week season curriculum. Use the Drills and Progressions menu to open each level.</p>
+  <p>30 interconnected technique trees, four video guides, 15 drill/progression levels, and a 17-week season curriculum. Use the Drills and Progressions menu to open each level.</p>
 </header>
 <div class="layout">
 <nav id="nav">
@@ -181,8 +181,7 @@ html[data-view="phone"] #collapse-button{display:none;right:max(14px,calc((100vw
 <button id="collapse-button" type="button" aria-label="Collapse menus">−</button>
 <button id="top-button" type="button" aria-label="Back to search">Top</button>
 <script>
-const sections = [
-{n:1,title:'Neutral Position',tree:`GOOD STANCE + HEAD POSITION + HAND FIGHTING
+const sections = [{n:1,title:'Neutral Position',tree:`GOOD STANCE + HEAD POSITION + HAND FIGHTING
 │
 ├── Head Position
 │   └── Against Forehead or Temple
@@ -197,7 +196,7 @@ const sections = [
 ├── Fakes
 │   └── Use Convincing Footwork, Level Changes, and Arm Movement
 └── Footwork / Angle Creation
-    └── Movement in All Directions, Staggered or Box Stance, Penetration Steps, Gather Step`,refs:[2,3,4,5,7,13,30]},
+    └── Movement in All Directions, Staggered or Box Stance, Penetration Steps, Gather Step`,refs:[2,3,4,5,7,13,27]},
 {n:2,title:'Collar-Tie',tree:`COLLAR TIE
 │
 ├── Collar-Tie — You Establish Collar Tie
@@ -319,7 +318,7 @@ const sections = [
     ├── Maintain Head Position
     ├── Knee / Leg Attack
     ├── Body-Lock Opportunity
-    └── Whizzer Battle / Scramble`,refs:[12,14,28]},
+    └── Whizzer Battle / Scramble`,refs:[12,14,25]},
 {n:5,title:'Russian 2-on-1',tree:`RUSSIAN / 2-ON-1
 │
 ├── Opponent Stays Upright
@@ -387,7 +386,7 @@ const sections = [
         ├── Tripod
         ├── Knee Slide
         ├── Run the Corner
-        └── Split the Middle`,refs:[8,9,10,11,30]},
+        └── Split the Middle`,refs:[8,9,10,11,27]},
 {n:8,title:'Double-Leg',tree:`DOUBLE LEG
 │
 ├── Setup
@@ -434,7 +433,7 @@ const sections = [
             ├── Underhook / Overhook
             ├── Step Over Opponent's Leg
             ├── Hook Inside Other Leg
-            └── Elevate and Roll`,refs:[9,10,12,15,30]},
+            └── Elevate and Roll`,refs:[9,10,12,15,27]},
 {n:9,title:'High-Crotch',tree:`HIGH CROTCH
 │
 ├── Opponent Stays Upright
@@ -496,7 +495,7 @@ const sections = [
 └── Opponent Turns Hips Away
     └── Turk
         ├── Takedown
-        └── Immediate Near Fall`,refs:[14,15,21,28]},
+        └── Immediate Near Fall`,refs:[14,15,21,25]},
 {n:11,title:'Low-Single',tree:`LOW SINGLE
 │
 ├── Secure Ankle / Heel
@@ -581,7 +580,7 @@ const sections = [
     └── Spin → Rear Control
 
 DEFENSIVE PROGRESSION:
-HEAD → HANDS / HORN UP → HIPS → ANGLE → COUNTERATTACK → SCORE`,refs:[12,14,28],coach:'Horning up sits between head/hands defense and full hip defense. The goal is not merely to stop the shot, but to create the next attack.'},
+HEAD → HANDS / HORN UP → HIPS → ANGLE → COUNTERATTACK → SCORE`,refs:[12,14,25],coach:'Horning up sits between head/hands defense and full hip defense. The goal is not merely to stop the shot, but to create the next attack.'},
 {n:14,title:'Opponent Has Your Leg',tree:`OPPONENT CAPTURES SINGLE
 │
 ├── Whizzer
@@ -607,7 +606,7 @@ HEAD → HANDS / HORN UP → HIPS → ANGLE → COUNTERATTACK → SCORE`,refs:[1
     ├── Roll Through
     ├── Leg Pass
     └── Funk Position
-        └── Control One or Both Ankles`,refs:[21,28]},
+        └── Control One or Both Ankles`,refs:[21,25]},
 {n:15,title:'Takedown → Top Transition',tree:`TAKEDOWN
 │
 ├── Immediately Establish
@@ -631,7 +630,7 @@ HEAD → HANDS / HORN UP → HIPS → ANGLE → COUNTERATTACK → SCORE`,refs:[1
 │   └── Cradle Tree
 │
 └── Opponent Builds Hips
-    └── Leg-Riding Tree`,refs:[16,18,19,20,21,22]},
+    └── Leg-Riding Tree`,refs:[16,17,18,20,21,22]},
 {n:16,title:'Breakdowns',tree:`BREAKDOWNS — TIGHT WAIST + SPIRAL RIDE
 │
 ├── Tight Waist — Attack Off the Whistle
@@ -670,8 +669,8 @@ HEAD → HANDS / HORN UP → HIPS → ANGLE → COUNTERATTACK → SCORE`,refs:[1
     │   ├── Ankle
     │   └── Breakdown
     └── Opponent Builds Hips
-        └── Insert Leg → Leg-Riding Tree`,refs:[18,19,20,21,22]},
-{n:18,title:'Wrist-Control → Tilt',tree:`TOP GETS WRIST
+        └── Insert Leg → Leg-Riding Tree`,refs:[17,18,20,21,22]},
+{n:17,title:'Wrist-Control → Tilt',tree:`TOP GETS WRIST
 │
 ├── Near Wrist
 │   └── Near-Wrist Tilt
@@ -692,8 +691,8 @@ HEAD → HANDS / HORN UP → HIPS → ANGLE → COUNTERATTACK → SCORE`,refs:[1
 │
 └── Arm Can Pass Through Crotch
     ├── Ball-and-Chain
-    └── Reverse Ball-and-Chain`,refs:[16,19]},
-{n:19,title:'Arm-Bar',tree:`GET ARM BAR
+    └── Reverse Ball-and-Chain`,refs:[16,18]},
+{n:18,title:'Arm-Bar',tree:`GET ARM BAR
 │
 ├── Spiral → Hammerlock
 ├── Opponent Posts Arm → Chop + Catch
@@ -719,7 +718,53 @@ HEAD → HANDS / HORN UP → HIPS → ANGLE → COUNTERATTACK → SCORE`,refs:[1
     └── Second Arm Available
         └── Double Bar Arm
             └── Near Leg Steps Over Head
-                └── Keep Moving Opposite Leg Until You Can Sit on Mat → Keep Elbows High and Into Back`,refs:[16,20,22,29]},
+                └── Keep Moving Opposite Leg Until You Can Sit on Mat → Keep Elbows High and Into Back`,refs:[16,20,22,26]},
+
+{n:19,title:'Hammerlock Series',tree:`HAMMERLOCK SERIES
+│
+├── TILTS
+│   ├── Tilt From Saddle
+│   │   └── Opposite Hand Holds Hammer → Go Under Chin → Drive → Roll Up and Over Ear
+│   ├── Arm-Bar Tilt
+│   │   └── Bar + Far Wrist → Lift Arm → Grab Your Own Bicep → Roll Up and Over
+│   ├── Tilt 2
+│   │   └── From Hammer, Transition to Arm Bar → Reach Under Chin → Drive Off Leg
+│   │       └── Put Heel Into Leg to Immobilize
+│   └── Rebar Tilt → Stack
+│       └── Bar + Wrist From 2-on-1 → Switch Sides → Drive Forward
+│           ├── Roll to Tilt
+│           └── Block Knee → Stack Onto Shoulder
+│
+├── HAMMERLOCK TURNS
+│   ├── Driving Hammer
+│   │   └── Push Hammer Away → Elbow Into Side of Head → Release Hammer
+│   │       └── Other Hand Goes Across Back → Head-Wrapped Half
+│   ├── Hammerlock Turn
+│   │   └── Push Hammer as Far Across Back as Possible → Turn Palm Up → Make a Bicep to Turn Opponent
+│   └── From Saddle Position
+│       └── Punch Arm Through → Elbow to Mat → Spin and Sprawl on Shoulder
+│           └── Reverse Half → Lock Hands → Lift Head
+│
+├── ARM BAR + HALF
+│   └── Get Arm Bar + Half → Drive Toward Back of Head
+│       ├── Drive Shoulder to Ear
+│       └── Stack the Half
+│
+├── SIDE BAR
+│   └── Hip Heist Under Shoulder
+│
+├── POWER CRADLE
+│   └── With Hammer Pushed as Far Across as Possible
+│       ├── Step Between Legs → Put Knee on Head
+│       ├── Pull Elbow to Opposite Side of Head
+│       ├── Pull and Shelf Head on Quadricep
+│       ├── Straighten Hammer → Squeeze Head and Knee Together
+│       ├── Step Leg Back → Scoop Under Foot
+│       └── Lock and Roll to Back
+│
+└── REVERSE HALF — IF POWER CRADLE IS NOT AVAILABLE
+    └── Put Arm Through Hammer → Elbow Across Back
+        └── Wrap Head → Lift and Twist Chin → Settle to Back`,refs:[18,20,21,22]},
 {n:20,title:'Half-Nelson',tree:`HALF NELSON
 │
 ├── Establish
@@ -813,7 +858,7 @@ HEAD → HANDS / HORN UP → HIPS → ANGLE → COUNTERATTACK → SCORE`,refs:[1
     └── Momentum Finish
         └── Tight Waist + Half → Pull Onto You → Throw to Side
             └── Pull Arm In → Squeeze Forearm Into Head → Spin Him Around
-                └── Follow by Spinning Onto Chest`,refs:[16,19,21,29,28,32]},
+                └── Follow by Spinning Onto Chest`,refs:[16,18,21,26,25,29]},
 {n:21,title:'Cradle',tree:`RECOGNIZE HEAD + KNEE RELATIONSHIP
 │
 ├── Grips
@@ -928,7 +973,7 @@ HEAD → HANDS / HORN UP → HIPS → ANGLE → COUNTERATTACK → SCORE`,refs:[1
 │
 └── Opponent's Elbow Above Shoulder
     ├── Push Elbow Above Head
-    └── Half Nelson`,refs:[16,20,29]},
+    └── Half Nelson`,refs:[16,20,26]},
 {n:23,title:'Bottom-Position',tree:`REFEREE'S POSITION
 │
 ├── FIRST PRIORITIES
@@ -956,7 +1001,7 @@ HEAD → HANDS / HORN UP → HIPS → ANGLE → COUNTERATTACK → SCORE`,refs:[1
         ├── Elbows Underneath
         ├── Build Base
         ├── Tripod / Quadpod
-        └── Return to Escape Tree`,refs:[24,29]},
+        └── Return to Escape Tree`,refs:[24,26]},
 {n:24,title:'Pinning Principles',tree:`PINNING PRINCIPLES
 │
 ├── KEEPING OPPONENT ON THEIR BACK
@@ -987,8 +1032,8 @@ HEAD → HANDS / HORN UP → HIPS → ANGLE → COUNTERATTACK → SCORE`,refs:[1
     │   ├── Work Arms Inside Opponent's Arms
     │   └── Create Space → Turn Toward Belly → Rebuild Base
     └── Get Parallel
-        └── Use Feet to Walk Hips Toward a Parallel Position to Opponent`,refs:[19,20,21,22,23,29]},
-{n:28,title:'Scramble',tree:`SCRAMBLE STARTS
+        └── Use Feet to Walk Hips Toward a Parallel Position to Opponent`,refs:[18,20,21,22,23,26]},
+{n:25,title:'Scramble',tree:`SCRAMBLE STARTS
 │
 ├── PRIORITY 1 — HEAD
 │   └── Get Head Higher When Possible
@@ -1023,7 +1068,7 @@ HEAD → HANDS / HORN UP → HIPS → ANGLE → COUNTERATTACK → SCORE`,refs:[1
     ├── STOP SCRAMBLING
     ├── Cover
     └── Establish Control`,refs:[14,21]},
-{n:29,title:"Defense: Referee's Position",tree:`DEFENSE — REFEREE'S POSITION
+{n:26,title:"Defense: Referee's Position",tree:`DEFENSE — REFEREE'S POSITION
 │
 ├── Defense Against Legs In
 │   ├── As Hook Is Coming In → Keep Elbows and Knees Connected → Catch Leg and Push Away
@@ -1072,8 +1117,8 @@ HEAD → HANDS / HORN UP → HIPS → ANGLE → COUNTERATTACK → SCORE`,refs:[1
     ├── Free Trapped Hand / Wrist Before Roll Starts
     ├── Move Targeted Leg Out of Reach → Keep a Wide Base
     ├── Follow Hips → Avoid Driving Across Their Shoulders Into Roll
-    └── If Rolled → Clear Arm Control → Turn Toward Belly → Recover`,refs:[23,19,20,22]},
-{n:30,title:'Defense: Neutral',tree:`DEFENSE — NEUTRAL
+    └── If Rolled → Clear Arm Control → Turn Toward Belly → Recover`,refs:[23,18,20,22]},
+{n:27,title:'Defense: Neutral',tree:`DEFENSE — NEUTRAL
 │
 ├── Defense Against Front Headlock
 │   ├── Control Chinning Wrist With Both Hands
@@ -1129,8 +1174,8 @@ HEAD → HANDS / HORN UP → HIPS → ANGLE → COUNTERATTACK → SCORE`,refs:[1
     ├── Opponent Locks Upper Body → Hand Fight + Create Hip Space
     ├── Avoid Reaching / Leaning Over Their Hips
     ├── Already Airborne → Use Practiced Breakfall → Do Not Post a Straight Arm
-    └── After Landing → Clear Control → Belly / Base → Recover`,refs:[12,13,14,31,32],coach:'Start each drill before the hold is fully secured, then add controlled resistance. Once a hold is locked, the exact escape depends on the grip and body position; stop and reset if the neck or shoulder is trapped.'},
-{n:31,title:'Misdirection Shots',tree:`FAKE → CREATE A REACTION → FOLLOW WITH A SECOND MOVE
+    └── After Landing → Clear Control → Belly / Base → Recover`,refs:[12,13,14,28,29],coach:'Start each drill before the hold is fully secured, then add controlled resistance. Once a hold is locked, the exact escape depends on the grip and body position; stop and reset if the neck or shoulder is trapped.'},
+{n:28,title:'Misdirection Shots',tree:`FAKE → CREATE A REACTION → FOLLOW WITH A SECOND MOVE
 │
 ├── Use Many Fakes
 │   ├── Fake Shots
@@ -1162,8 +1207,8 @@ HEAD → HANDS / HORN UP → HIPS → ANGLE → COUNTERATTACK → SCORE`,refs:[1
 └── Read the Reaction
     ├── Opponent Reacts → Attack the Opening With the Second Move
     ├── No Opening → Change Fake, Direction, or Timing
-    └── Keep Moving → Connect the Fake and Follow-Up`,refs:[1,2,4,5,7,8,9,10,11,12,32],coach:'Many combinations work. These are examples, not a fixed sequence: make the fake believable, read the reaction, and follow immediately with the next move.'},
-{n:32,title:'Throws',tree:`THROWS — START FROM CONTROL / TIE-UP
+    └── Keep Moving → Connect the Fake and Follow-Up`,refs:[1,2,4,5,7,8,9,10,11,12,29],coach:'Many combinations work. These are examples, not a fixed sequence: make the fake believable, read the reaction, and follow immediately with the next move.'},
+{n:29,title:'Throws',tree:`THROWS — START FROM CONTROL / TIE-UP
 │
 ├── Underhook + Opposite Wrist / Elbow
 │   ├── Hip Toss
@@ -1196,8 +1241,8 @@ HEAD → HANDS / HORN UP → HIPS → ANGLE → COUNTERATTACK → SCORE`,refs:[1
 │
 └── Russian 2-on-1
     ├── Uchi Mata
-    └── Osoto Gari`,refs:[4,5,12,31]},
-{n:33,title:"Gable's Advanced Neutral Drills",tree:`GABLE'S ADVANCED NEUTRAL DRILLS
+    └── Osoto Gari`,refs:[4,5,12,28]},
+{n:30,title:"Gable's Advanced Neutral Drills",tree:`GABLE'S ADVANCED NEUTRAL DRILLS
 │
 ├── SHOT DEFENSE → ATTACK
 │   ├── Opponent Shoots → Block With Head → Circle
@@ -1288,7 +1333,7 @@ HEAD → HANDS / HORN UP → HIPS → ANGLE → COUNTERATTACK → SCORE`,refs:[1
     └── Drive-Carry
         ├── Fireman's Step-In → Lift and Drive Forward → Pull Head Out
         ├── Same-Side Ankle Pick
-        └── Boot Scoot → Elbow Rip → Drop Hip to Mat → Get Behind`,refs:[1,2,4,5,7,8,9,10,11,12,13,29,30,31,32]}
+        └── Boot Scoot → Elbow Rip → Drop Hip to Mat → Get Behind`,refs:[1,2,4,5,7,8,9,10,11,12,13,26,27,28,29]}
 ];
 
 const cradleVideoGuides = [{"n": 34, "title": "Shalles Cradles", "video": "HYezqa89vQ0", "videoTitle": "Wade Schalles Cradle Masterclass — Every Cradle in Wrestling Explained", "refs": [21, 35], "intro": "Cradle families, connected attacks, and the clock principles behind pinning. Actual spoken timestamps replace the inaccurate published chapter labels. The cradle-family overview begins at 34:41; 2:05 is still practice-design instruction.", "groups": [{"title": "Cradle types and connected attacks", "rows": [{"time": "2:49", "name": "High crotch → double leg → bottom-leg cradle", "steps": "Enter the high crotch; change to a double; finish the takedown; reach elbow-deep into bottom-leg control, connect the hands, and turn.", "coach": "Make the pinning transition part of the takedown repetition."}, {"time": "4:59", "name": "Post double → cradle", "steps": "Use the raised hands for the post-double entry; change hands during the takedown; place the elbow deeply behind the knee and connect.", "coach": "Arrange the cradle as the opponent comes down."}, {"time": "5:35", "name": "Switch → cradle", "steps": "Switch from underneath; reach deeply over the head, connect to the leg, and continue into the turn.", "coach": "Link the reversal to a pinning attack instead of resetting."}, {"time": "34:41", "name": "Near-side cradle", "steps": "Encircle the head and the leg closest to you; connect the hands.", "coach": "Near identifies the captured leg relative to your position. This clip gives an overview, not a complete finish lesson."}, {"time": "34:51", "name": "Far-side cradle", "steps": "Remain on the same side; reach across for the farther leg; connect it to the head.", "coach": "The captured leg changes; you need not change sides."}, {"time": "34:58", "name": "Bottom-leg cradle", "steps": "Reach underneath to collect the leg; drive the opponent onto the side; connect the head to the bottom leg and continue the turn.", "coach": "Bottom describes the leg underneath once the opponent is on the side."}, {"time": "35:17", "name": "Far-side bottom-leg cradle", "steps": "From the demonstrated ride, elevate and turn the opponent; transition around the far bottom leg.", "coach": "The captions appear to name a Navy ride; confirm the starting ride visually."}, {"time": "35:39", "name": "Clamp cradle series", "steps": "Pinch the near thigh between your legs; maintain the clamp while riding; transition to the far or near cradle as the opening appears.", "coach": "Establish thigh control first. Schalles highlights this series for younger wrestlers."}, {"time": "36:18", "name": "Crossface cradle", "steps": "Establish crossface and elbow control; drive; collect the leg as the opponent steps up; grasp your own wrist.", "coach": "Retain the crossface connection. Notice the different wrist grip."}, {"time": "36:41", "name": "Under-leg cradle against a low single", "steps": "From the low-single position, reposition over the attacker; reach underneath your own leg and connect around the head and leg.", "coach": "The route under your own leg distinguishes this variation. The initial leg movement needs visual confirmation."}, {"time": "37:20", "name": "Leg ride → under-leg cradle", "steps": "Begin with a leg ride; as the opponent drops sideways and ducks under your leg, reach underneath and connect.", "coach": "Recognize the duck-under as the opening."}, {"time": "37:38", "name": "Near-side biceps cradle", "steps": "Begin the near-cradle reach; when the opponent grabs the hand and draws the elbows inward, capture the biceps with the available hand.", "coach": "Use the opponent's hand connection instead of insisting on a conventional hand-to-hand lock."}, {"time": "38:45", "name": "Far-side biceps cradle", "steps": "Drive and reach for the far cradle; when the opponent catches the hand or fingers, capture the biceps.", "coach": "Retain biceps control as the opponent brings the arms inward."}]}, {"title": "Coaching foundations", "rows": [{"time": "0:05", "name": "Include pinning in every phase", "steps": "Attach a pinning transition to takedowns, reversals, and riding repetitions.", "coach": "Continue toward a fall when the position allows."}, {"time": "6:23", "name": "Teach from the finish backward", "steps": "Teach the finish first; progressively add penetration, level change, movement, and stance.", "coach": "Each repetition continues through the finish, avoiding a habit of stopping mid-attack."}, {"time": "13:09", "name": "Build a pinning habit", "steps": "Connect familiar moves to pinning attacks: switch to cradle, double leg to bottom-leg cradle.", "coach": "Treat the finishing transition as part of the repetition."}, {"time": "17:38", "name": "Clock-position language", "steps": "Use the bottom wrestler's head as 12 and feet as 6 wherever the body points on the mat.", "coach": "The clock follows the wrestler, not the printed mat markings."}, {"time": "19:03", "name": "Remove the supporting limb", "steps": "Identify the arm or leg blocking the turn; bring it inward, or control it while moving the body over it.", "coach": "Remove the post before forcing the turn."}, {"time": "21:44", "name": "Drive through the controlled opening", "steps": "Examples: right-arm control toward 1:30; left-arm chop toward 10:30; right arm and right leg controlled toward 3.", "coach": "Choose direction from the support you control. Directions describe the demonstrated orientation."}, {"time": "22:18", "name": "Move weight forward", "steps": "In the half-Nelson and bar-arm examples, advance the upper body to place more weight forward.", "coach": "Supporting pinning instruction, not a separate cradle variation."}, {"time": "28:01", "name": "Hold the pinning position", "steps": "Establish upper-body contact and an angle across the opponent; when facing down, lift the knees; when facing up, lift the hips.", "coach": "Make the opponent carry the weight instead of resting it on the mat."}, {"time": "30:58", "name": "Adjust pressure during the turn", "steps": "Drive onto the side; when chest position becomes too high, adjust backward/downward and resume the drive.", "coach": "Finish with useful chest pressure rather than hips replacing the chest."}, {"time": "39:20", "name": "Review and next lesson", "steps": "Review the cradle families and foundational principles.", "coach": "The fuller grip lesson is in the next video, Cradle mastery."}]}], "tree": "Wade Schalles Cradle Masterclass — Every Cradle in Wrestling Explained\nCradle families, connected attacks, and the clock principles behind pinning. Actual spoken timestamps replace the inaccurate published chapter labels. The cradle-family overview begins at 34:41; 2:05 is still practice-design instruction.\n2:49 High crotch → double leg → bottom-leg cradle Enter the high crotch; change to a double; finish the takedown; reach elbow-deep into bottom-leg control, connect the hands, and turn. Make the pinning transition part of the takedown repetition.\n4:59 Post double → cradle Use the raised hands for the post-double entry; change hands during the takedown; place the elbow deeply behind the knee and connect. Arrange the cradle as the opponent comes down.\n5:35 Switch → cradle Switch from underneath; reach deeply over the head, connect to the leg, and continue into the turn. Link the reversal to a pinning attack instead of resetting.\n34:41 Near-side cradle Encircle the head and the leg closest to you; connect the hands. Near identifies the captured leg relative to your position. This clip gives an overview, not a complete finish lesson.\n34:51 Far-side cradle Remain on the same side; reach across for the farther leg; connect it to the head. The captured leg changes; you need not change sides.\n34:58 Bottom-leg cradle Reach underneath to collect the leg; drive the opponent onto the side; connect the head to the bottom leg and continue the turn. Bottom describes the leg underneath once the opponent is on the side.\n35:17 Far-side bottom-leg cradle From the demonstrated ride, elevate and turn the opponent; transition around the far bottom leg. The captions appear to name a Navy ride; confirm the starting ride visually.\n35:39 Clamp cradle series Pinch the near thigh between your legs; maintain the clamp while riding; transition to the far or near cradle as the opening appears. Establish thigh control first. Schalles highlights this series for younger wrestlers.\n36:18 Crossface cradle Establish crossface and elbow control; drive; collect the leg as the opponent steps up; grasp your own wrist. Retain the crossface connection. Notice the different wrist grip.\n36:41 Under-leg cradle against a low single From the low-single position, reposition over the attacker; reach underneath your own leg and connect around the head and leg. The route under your own leg distinguishes this variation. The initial leg movement needs visual confirmation.\n37:20 Leg ride → under-leg cradle Begin with a leg ride; as the opponent drops sideways and ducks under your leg, reach underneath and connect. Recognize the duck-under as the opening.\n37:38 Near-side biceps cradle Begin the near-cradle reach; when the opponent grabs the hand and draws the elbows inward, capture the biceps with the available hand. Use the opponent's hand connection instead of insisting on a conventional hand-to-hand lock.\n38:45 Far-side biceps cradle Drive and reach for the far cradle; when the opponent catches the hand or fingers, capture the biceps. Retain biceps control as the opponent brings the arms inward.\n0:05 Include pinning in every phase Attach a pinning transition to takedowns, reversals, and riding repetitions. Continue toward a fall when the position allows.\n6:23 Teach from the finish backward Teach the finish first; progressively add penetration, level change, movement, and stance. Each repetition continues through the finish, avoiding a habit of stopping mid-attack.\n13:09 Build a pinning habit Connect familiar moves to pinning attacks: switch to cradle, double leg to bottom-leg cradle. Treat the finishing transition as part of the repetition.\n17:38 Clock-position language Use the bottom wrestler's head as 12 and feet as 6 wherever the body points on the mat. The clock follows the wrestler, not the printed mat markings.\n19:03 Remove the supporting limb Identify the arm or leg blocking the turn; bring it inward, or control it while moving the body over it. Remove the post before forcing the turn.\n21:44 Drive through the controlled opening Examples: right-arm control toward 1:30; left-arm chop toward 10:30; right arm and right leg controlled toward 3. Choose direction from the support you control. Directions describe the demonstrated orientation.\n22:18 Move weight forward In the half-Nelson and bar-arm examples, advance the upper body to place more weight forward. Supporting pinning instruction, not a separate cradle variation.\n28:01 Hold the pinning position Establish upper-body contact and an angle across the opponent; when facing down, lift the knees; when facing up, lift the hips. Make the opponent carry the weight instead of resting it on the mat.\n30:58 Adjust pressure during the turn Drive onto the side; when chest position becomes too high, adjust backward/downward and resume the drive. Finish with useful chest pressure rather than hips replacing the chest.\n39:20 Review and next lesson Review the cradle families and foundational principles. The fuller grip lesson is in the next video, Cradle mastery."}, {"n": 35, "title": "Cradle mastery", "video": "eMU4uOp6RCY", "videoTitle": "Wade Schalles Cradle Mastery — Best Grips, Breakdowns & Pinning Finishes", "refs": [21, 34], "intro": "Grips, setups, and turnovers organized by far/near cradle and raised/flat starting position. Times follow the spoken captions rather than the inaccurate published chapter labels.", "groups": [{"title": "Grips, tightening and setup principles", "rows": [{"time": "0:05", "name": "Largest possible locking circle", "steps": "Reach around the head and leg without unnecessary hand overlap.", "coach": "Overlapping farther shortens the circle, especially for shorter-armed wrestlers."}, {"time": "0:57", "name": "Finger-roll grip", "steps": "Bring fingertips together; curl fingers into the opposing hand; tuck thumbs into the openings.", "coach": "Protect the digits and rehearse connecting until automatic."}, {"time": "1:57", "name": "Protect the grip", "steps": "Secure exposed thumbs and fingers while maintaining the connection.", "coach": "Deny a loose digit the opponent can grab."}, {"time": "2:28", "name": "Butterfly grip", "steps": "Join the hands in the demonstrated overlapping configuration; retain elbows close to the body.", "coach": "Useful grip, but a smaller circle. Check the exact configuration in the video."}, {"time": "2:48", "name": "Crossface-cradle wrist grip", "steps": "Keep the original crossface control; reach around with the other hand and grasp your own wrist.", "coach": "Preserve the crossface while completing the connection."}, {"time": "3:03", "name": "Biceps-hook grip", "steps": "Reach through the demonstrated position and wrap the whole hand around the biceps.", "coach": "Use a hook, not a thumb-and-finger pinch."}, {"time": "3:36", "name": "Rotational grip-breaking example", "steps": "From rear standing control, rotate the joined hands to unwind the connection progressively.", "coach": "Rotate the hand connection rather than peeling individual fingers. Strength numbers are an illustration, not measurements."}, {"time": "5:01", "name": "Finger roll versus butterfly under extension", "steps": "Compare grips as the arms move from the torso; recover close elbows with the butterfly.", "coach": "Schalles prefers finger roll under extension; butterfly depends more on elbow position."}, {"time": "6:34", "name": "Tighten the cradle", "steps": "Pull joined hands toward the chest, then lower the elbows.", "coach": "Use the same simple adjustment when the connection feels loose."}, {"time": "7:19", "name": "Maintain the lock while adjusting", "steps": "Retain the hand connection and tighten through body and elbow position.", "coach": "Opening the grip gives an opponent a moment to straighten. Release normally for stoppages."}, {"time": "9:10", "name": "Passive and aggressive setups", "steps": "Passive: recognize head-and-knee proximity in the opponent's movement. Aggressive: create it through pressure, such as a crossface.", "coach": "Recognize supplied openings before relying on force. Captions confuse near/far terminology in one sit-out example."}, {"time": "10:34", "name": "Shift weight forward while riding", "steps": "Use the chop, spiral ride, or ankle control to move weight from hips onto hands.", "coach": "From underneath, slide the knees back under to recover a stronger base."}, {"time": "13:05", "name": "Add leg control", "steps": "Once the cradle is established, use the available leg hook to assist the turn.", "coach": "Leg involvement reduces demand on arms and grip."}, {"time": "14:04", "name": "Pressure philosophy", "steps": "Schalles discusses pressure that prompts reactions and positional concessions.", "coach": "He calls it legal discomfort; this is his description, not a determination under current competition rules."}]}, {"title": "Far cradle — opponent raised on a base", "rows": [{"time": "17:09", "name": "Initial far-cradle positioning", "steps": "Connect one elbow around the neck and the other behind or slightly above the knee; secure the hands.", "coach": "Obtaining the lock comes first; he prefers the leg-side elbow slightly above the knee."}, {"time": "17:43", "name": "Same-side drive-over", "steps": "Move to the cradle side; in the example set the driving base toward 7:30 and drive toward 1:30.", "coach": "Drive through an arm's sector rather than sideways through both arm and leg."}, {"time": "19:31", "name": "Opposite-direction roll-through", "steps": "Pressure one way, redirect against resistance, and advance the head beyond the posting hand before rolling.", "coach": "Trap the posting arm. A head position too far back allows an arm-through brace."}, {"time": "22:06", "name": "Knees-between pullback", "steps": "Circle behind the hips; put knees between the legs; spread to remove the supporting foot; pull backward.", "coach": "An option for larger wrestlers. Remove the foot post before pulling."}, {"time": "22:58", "name": "Field-goal leg-lift finish", "steps": "Circle behind; place a foot inside the supporting leg; lift that support with the demonstrated motion.", "coach": "This is a lifting action to remove the post."}, {"time": "24:43", "name": "Cartwheel response to arm-through", "steps": "Retain the cradle when the opponent threads an arm through; change to the demonstrated cartwheel turnover.", "coach": "Advanced counter to the brace; requires direct visual instruction."}, {"time": "25:37", "name": "Inside-foot drive", "steps": "Insert a foot inside the leg position and drive from it into the forward diagonal turn.", "coach": "Coordinate the lower-body drive with the retained upper-body lock."}, {"time": "26:23", "name": "Back-hook extension", "steps": "Hook the thigh from behind; lift and extend the hook backward while keeping the cradle.", "coach": "Shift weight onto the supporting arm to collapse the base."}, {"time": "27:19", "name": "Hip-bump drive-over", "steps": "Work from behind; combine leg drive with a forward hip bump toward the demonstrated 1:30 direction.", "coach": "Drive with the whole body rather than arms alone."}]}, {"title": "Near cradle — opponent raised on a base", "rows": [{"time": "28:41", "name": "Near-cradle lock placement", "steps": "Begin from the raised teaching position; join the hands close to the head.", "coach": "Avoid joining halfway between head and knee or at the knee."}, {"time": "30:17", "name": "Diagonal drive-over", "steps": "Come off the knees; use coordinated body drive toward 10:30 in the example; bring the opponent onto the side.", "coach": "A decisive body action rather than a prolonged arm-only push."}, {"time": "31:22", "name": "Head-tuck forward turnover", "steps": "Guide the head underneath with the elbow adjustment; set the driving foot opposite the turnover and turn toward 1:30.", "coach": "The demonstrated driving base is 7:30 toward 1:30."}, {"time": "32:16", "name": "Sit-under turnover", "steps": "Trap the near arm with chest position; bring the knee underneath; sit through; draw the opponent over briefly and redirect onto the starting side.", "coach": "His preferred option. Starts on the right and finishes on the right in this demonstration."}, {"time": "33:43", "name": "Sit-under with early leg hook", "steps": "Establish the hook during the sit-under transition; consolidate with the arm adjustment after landing.", "coach": "Get the leg connection before the opponent settles. One elbow rises in this example."}, {"time": "34:45", "name": "Head-in-the-side, high-leg-back", "steps": "When hips lower and head rises, use the head-at-side position and demonstrated backward high-leg rotation.", "coach": "Choose turnover direction from the opponent's posture."}, {"time": "36:13", "name": "Head-curl variation", "steps": "Move the head farther underneath and use the related high-leg rotation.", "coach": "Head route and support need visual checking; captions do not establish every detail."}]}, {"title": "Near cradle — opponent flat", "rows": [{"time": "37:23", "name": "Sprawl-back shoulder-hook turnover", "steps": "Retain the near cradle; sprawl back until the near shoulder is visible; engage it with your shoulder; drive from the legs.", "coach": "His first teaching choice here. Avoid being draped too far over the opponent."}, {"time": "39:30", "name": "Doggy fire hydrant turnover", "steps": "Elevate the captured leg; step through; scoop the other leg; continue pulling through the turn.", "coach": "Coordinate the arm lift with the leg scoop."}, {"time": "40:38", "name": "Single step-over roll", "steps": "Hook the top leg; rotate head toward hips and hips toward head; establish the demonstrated figure-four control.", "coach": "Lower the controlling foot/heel after the roll instead of leaving it suspended."}, {"time": "41:43", "name": "Double step-over", "steps": "Step over and draw the leg toward you; bring the second leg over; step up and continue toward the head.", "coach": "Collect with the first hook before the second step. Face in the same direction as the opponent's head in this variation."}, {"time": "43:44", "name": "Over-the-head roll", "steps": "Keep the lock; rotate the hips over the head area; roll through and reestablish top pressure.", "coach": "Schalles references Ben Askren's use and says he did not personally rely on it."}, {"time": "44:24", "name": "Knees-under elevation turnover", "steps": "Bring knees close under the chest; elevate the braced body; continue into the turn.", "coach": "Used against a broad base; coordinate elevation immediately with the turnover."}]}, {"title": "Far cradle — opponent flat", "rows": [{"time": "45:49", "name": "Tripod and knee-positioned pullback", "steps": "Retain the far cradle; raise hips and straighten arms; advance the knee nearest the head into the demonstrated side position; transition backward.", "coach": "Exception to hands-in/elbows-down. Concentrated knee pressure needs direct coaching, not reconstruction from captions."}, {"time": "47:44", "name": "Sit-out pullback", "steps": "Turn the back toward the opponent; sit through; place a foot between the legs; drive from it and pull backward.", "coach": "A wide sideways arm post makes this harder."}, {"time": "48:35", "name": "Headstand turnover", "steps": "Retain the cradle; use the demonstrated inverted rise and controlled descent to turn.", "coach": "Advanced inversion: support and landing details require the demonstration."}, {"time": "49:43", "name": "Elevation against a broad base", "steps": "Raise into the tripod; arrange the supporting feet; elevate clear of the mat and transition backward with the lock.", "coach": "Removing mat contact eliminates the posts. Exact lifting and landing mechanics require direct coaching."}]}], "tree": "Wade Schalles Cradle Mastery — Best Grips, Breakdowns & Pinning Finishes\nGrips, setups, and turnovers organized by far/near cradle and raised/flat starting position. Times follow the spoken captions rather than the inaccurate published chapter labels.\n0:05 Largest possible locking circle Reach around the head and leg without unnecessary hand overlap. Overlapping farther shortens the circle, especially for shorter-armed wrestlers.\n0:57 Finger-roll grip Bring fingertips together; curl fingers into the opposing hand; tuck thumbs into the openings. Protect the digits and rehearse connecting until automatic.\n1:57 Protect the grip Secure exposed thumbs and fingers while maintaining the connection. Deny a loose digit the opponent can grab.\n2:28 Butterfly grip Join the hands in the demonstrated overlapping configuration; retain elbows close to the body. Useful grip, but a smaller circle. Check the exact configuration in the video.\n2:48 Crossface-cradle wrist grip Keep the original crossface control; reach around with the other hand and grasp your own wrist. Preserve the crossface while completing the connection.\n3:03 Biceps-hook grip Reach through the demonstrated position and wrap the whole hand around the biceps. Use a hook, not a thumb-and-finger pinch.\n3:36 Rotational grip-breaking example From rear standing control, rotate the joined hands to unwind the connection progressively. Rotate the hand connection rather than peeling individual fingers. Strength numbers are an illustration, not measurements.\n5:01 Finger roll versus butterfly under extension Compare grips as the arms move from the torso; recover close elbows with the butterfly. Schalles prefers finger roll under extension; butterfly depends more on elbow position.\n6:34 Tighten the cradle Pull joined hands toward the chest, then lower the elbows. Use the same simple adjustment when the connection feels loose.\n7:19 Maintain the lock while adjusting Retain the hand connection and tighten through body and elbow position. Opening the grip gives an opponent a moment to straighten. Release normally for stoppages.\n9:10 Passive and aggressive setups Passive: recognize head-and-knee proximity in the opponent's movement. Aggressive: create it through pressure, such as a crossface. Recognize supplied openings before relying on force. Captions confuse near/far terminology in one sit-out example.\n10:34 Shift weight forward while riding Use the chop, spiral ride, or ankle control to move weight from hips onto hands. From underneath, slide the knees back under to recover a stronger base.\n13:05 Add leg control Once the cradle is established, use the available leg hook to assist the turn. Leg involvement reduces demand on arms and grip.\n14:04 Pressure philosophy Schalles discusses pressure that prompts reactions and positional concessions. He calls it legal discomfort; this is his description, not a determination under current competition rules.\n17:09 Initial far-cradle positioning Connect one elbow around the neck and the other behind or slightly above the knee; secure the hands. Obtaining the lock comes first; he prefers the leg-side elbow slightly above the knee.\n17:43 Same-side drive-over Move to the cradle side; in the example set the driving base toward 7:30 and drive toward 1:30. Drive through an arm's sector rather than sideways through both arm and leg.\n19:31 Opposite-direction roll-through Pressure one way, redirect against resistance, and advance the head beyond the posting hand before rolling. Trap the posting arm. A head position too far back allows an arm-through brace.\n22:06 Knees-between pullback Circle behind the hips; put knees between the legs; spread to remove the supporting foot; pull backward. An option for larger wrestlers. Remove the foot post before pulling.\n22:58 Field-goal leg-lift finish Circle behind; place a foot inside the supporting leg; lift that support with the demonstrated motion. This is a lifting action to remove the post.\n24:43 Cartwheel response to arm-through Retain the cradle when the opponent threads an arm through; change to the demonstrated cartwheel turnover. Advanced counter to the brace; requires direct visual instruction.\n25:37 Inside-foot drive Insert a foot inside the leg position and drive from it into the forward diagonal turn. Coordinate the lower-body drive with the retained upper-body lock.\n26:23 Back-hook extension Hook the thigh from behind; lift and extend the hook backward while keeping the cradle. Shift weight onto the supporting arm to collapse the base.\n27:19 Hip-bump drive-over Work from behind; combine leg drive with a forward hip bump toward the demonstrated 1:30 direction. Drive with the whole body rather than arms alone.\n28:41 Near-cradle lock placement Begin from the raised teaching position; join the hands close to the head. Avoid joining halfway between head and knee or at the knee.\n30:17 Diagonal drive-over Come off the knees; use coordinated body drive toward 10:30 in the example; bring the opponent onto the side. A decisive body action rather than a prolonged arm-only push.\n31:22 Head-tuck forward turnover Guide the head underneath with the elbow adjustment; set the driving foot opposite the turnover and turn toward 1:30. The demonstrated driving base is 7:30 toward 1:30.\n32:16 Sit-under turnover Trap the near arm with chest position; bring the knee underneath; sit through; draw the opponent over briefly and redirect onto the starting side. His preferred option. Starts on the right and finishes on the right in this demonstration.\n33:43 Sit-under with early leg hook Establish the hook during the sit-under transition; consolidate with the arm adjustment after landing. Get the leg connection before the opponent settles. One elbow rises in this example.\n34:45 Head-in-the-side, high-leg-back When hips lower and head rises, use the head-at-side position and demonstrated backward high-leg rotation. Choose turnover direction from the opponent's posture.\n36:13 Head-curl variation Move the head farther underneath and use the related high-leg rotation. Head route and support need visual checking; captions do not establish every detail.\n37:23 Sprawl-back shoulder-hook turnover Retain the near cradle; sprawl back until the near shoulder is visible; engage it with your shoulder; drive from the legs. His first teaching choice here. Avoid being draped too far over the opponent.\n39:30 Doggy fire hydrant turnover Elevate the captured leg; step through; scoop the other leg; continue pulling through the turn. Coordinate the arm lift with the leg scoop.\n40:38 Single step-over roll Hook the top leg; rotate head toward hips and hips toward head; establish the demonstrated figure-four control. Lower the controlling foot/heel after the roll instead of leaving it suspended.\n41:43 Double step-over Step over and draw the leg toward you; bring the second leg over; step up and continue toward the head. Collect with the first hook before the second step. Face in the same direction as the opponent's head in this variation.\n43:44 Over-the-head roll Keep the lock; rotate the hips over the head area; roll through and reestablish top pressure. Schalles references Ben Askren's use and says he did not personally rely on it.\n44:24 Knees-under elevation turnover Bring knees close under the chest; elevate the braced body; continue into the turn. Used against a broad base; coordinate elevation immediately with the turnover.\n45:49 Tripod and knee-positioned pullback Retain the far cradle; raise hips and straighten arms; advance the knee nearest the head into the demonstrated side position; transition backward. Exception to hands-in/elbows-down. Concentrated knee pressure needs direct coaching, not reconstruction from captions.\n47:44 Sit-out pullback Turn the back toward the opponent; sit through; place a foot between the legs; drive from it and pull backward. A wide sideways arm post makes this harder.\n48:35 Headstand turnover Retain the cradle; use the demonstrated inverted rise and controlled descent to turn. Advanced inversion: support and landing details require the demonstration.\n49:43 Elevation against a broad base Raise into the tripod; arrange the supporting feet; elevate clear of the mat and transition backward with the lock. Removing mat contact eliminates the posts. Exact lifting and landing mechanics require direct coaching."}];
@@ -1758,25 +1803,26 @@ const curriculumLessonDetails = [[["Stance-motion-sprawl repetitions; level-chan
 
 const treeAliases = [
   ['Pinning Principles',24],['Getting Off Your Back',24],['Keeping Opponent on Their Back',24],['Lateral Bridges',24],['Pinning-Position Live',24],
-  ['Bottom vs Wrist-Ride',29],['Bottom vs Wrist Ride',29],['Bottom vs Half-Nelson',29],['Bottom vs Half Nelson',29],['Bottom vs Arm-Bar',29],['Bottom vs Arm Bar',29],['Bottom vs Leg-Ride',29],['Bottom vs Leg Ride',29],['Defense Against Wrist Ride',29],['Defense Against Half-Nelson',29],['Defense Against Arm Bar',29],['Defense Against Legs In',29],['Leg-ride defense',29],
+  ['Bottom vs Wrist-Ride',26],['Bottom vs Wrist Ride',26],['Bottom vs Half-Nelson',26],['Bottom vs Half Nelson',26],['Bottom vs Arm-Bar',26],['Bottom vs Arm Bar',26],['Bottom vs Leg-Ride',26],['Bottom vs Leg Ride',26],['Defense Against Wrist Ride',26],['Defense Against Half-Nelson',26],['Defense Against Arm Bar',26],['Defense Against Legs In',26],['Leg-ride defense',26],
   ['Convert to Single Leg',7],['Convert to Single',7],
-  ['Defense Against Front Headlock',30],['Defend Front Headlock',30],
+  ['Defense Against Front Headlock',27],['Defend Front Headlock',27],
   ['Snapdowns',6],['Snap Down',6],['Snap-down',6],
-  ["Gable's Advanced Neutral Drills",33],
+  ["Gable's Advanced Neutral Drills",30],
   ['Front-Headlock Tree',12],['Front Headlock',12],
   ['Single-Leg Tree',10],['Shin-Whizzer Tree',10],['Shin-Whizzer Battle',10],['Single Leg',10],['Head-Inside Single',10],['Sweep Single',10],
   ['Russian / 2-on-1 Tree',5],['Russian 2-on-1',5],['Russian tie',5],['2-on-1',5],
   ['Leg-Riding Tree',22],['Leg Ride',22],['Legs In',22],['Legs in',22],
-  ['Arm-Bar Tree',19],['Arm Bar',19],['Arm bar',19],['Rebar',19],
-  ['Cradle Tree',21],['Cradle',21],['Tilt Tree',18],['Tilts',18],['Tilt',18],
+  ['Hammerlock Series',19],['Hammerlock',19],
+  ['Arm-Bar Tree',18],['Arm Bar',18],['Arm bar',18],['Rebar',18],
+  ['Cradle Tree',21],['Cradle',21],['Tilt Tree',17],['Tilts',17],['Tilt',17],
   ['Half-Nelson Tree',20],['Head-Wrapped Half Nelson',20],['Half Nelson',20],['Half-Nelson',20],
   ['Wrist-Control Tree',3],['Wrist Control',3],['Underhook Tree',4],['Underhook',4],
-  ['Scramble',28],['Merkle',28],['Spladle',28],
+  ['Scramble',25],['Merkle',25],['Spladle',25],
   ['Double Leg',8],['Double-Leg',8],['High Crotch',9],['High-Crotch',9],
   ['Low Single',11],['Low-Single',11],['Tight Waist',16],['Tight-waist',16],['Tight waist',16],
-  ['Spiral Ride',17],['Spiral ride',17],['Spiral',17],['Clearing Collar Ties',2],['Collar-Tie',2],['Collar Tie',2],['Collar tie',2],
+  ['Spiral Ride',16],['Spiral ride',16],['Spiral',16],['Clearing Collar Ties',2],['Collar-Tie',2],['Collar Tie',2],['Collar tie',2],
   ['Shot Recovery',7],['Neutral Defense',13],['Peterson',23],
-  ['Cow Catcher',32],['Pancake',32],['Lateral Drop',32],['Hip Toss',32],['Bear Hug',32],['Body Lock',32],['Osoto Gari',32],['Uchi Mata',32]
+  ['Cow Catcher',29],['Pancake',29],['Lateral Drop',29],['Hip Toss',29],['Bear Hug',29],['Body Lock',29],['Osoto Gari',29],['Uchi Mata',29]
 ].sort((a,b)=>b[0].length-a[0].length);
 
 function linkTreeKeywords(text,currentTree=null){
