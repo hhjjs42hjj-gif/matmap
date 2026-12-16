@@ -2027,7 +2027,7 @@ sections.forEach((s,i)=>{
   const sec=document.createElement('section');
   sec.className='section'+(i===0?' active':'');
   sec.id=`section-${s.n}`;
-  const refLinks=(s.refs||[]).map(n=>`<a href="#section-${n}" data-go="${n}">${byNum[n].displayNumber}. ${byNum[n].title}</a>`).join('');
+  const refLinks=(s.refs||[]).filter(n=>byNum[n]).map(n=>`<a href="#section-${n}" data-go="${n}">${byNum[n].displayNumber}. ${byNum[n].title}</a>`).join('');
   sec.innerHTML=`<div class="card">
     <h2>${s.displayNumber}. ${s.title}${s.badge?`<span class="badge">${s.badge}</span>`:''}</h2>
     ${s.video ? renderCradleGuide(s) : `<div class="sub">Click any linked tree reference to jump to that related section.</div><div class="tree">${addTreeLinks(s.tree,s.n)}</div>`}
