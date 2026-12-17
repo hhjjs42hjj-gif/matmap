@@ -166,7 +166,7 @@ html[data-view="phone"] #collapse-button{display:none;right:max(14px,calc((100vw
     <button type="button" data-view-mode="monitor" aria-pressed="false">Monitor</button>
     <button type="button" data-view-mode="phone" aria-pressed="false">iPhone</button>
   </div></div>
-  <p>30 interconnected technique trees, four video guides, 15 drill/progression levels, and a 17-week season curriculum. Use the Drills and Progressions menu to open each level.</p>
+  <p>28 interconnected technique trees, five video guides, 15 drill/progression levels, and a 17-week season curriculum. Use the Drills and Progressions menu to open each level.</p>
 </header>
 <div class="layout">
 <nav id="nav">
@@ -387,115 +387,122 @@ const sections = [{n:1,title:'Neutral Position',tree:`GOOD STANCE + HEAD POSITIO
         ├── Knee Slide
         ├── Run the Corner
         └── Split the Middle`,refs:[8,9,10,11,27]},
-{n:8,title:'Double-Leg',tree:`DOUBLE LEG
+{n:8,title:'Single-leg takedowns',tree:`SINGLE-LEG TAKEDOWNS
 │
-├── Setup
-│   └── Club and Move Opponent → Level Change → Fake Shot → Snapdowns → Shoot
+├── Double-Leg
+│   DOUBLE LEG
+│   │
+│   ├── Setup
+│   │   └── Club and Move Opponent → Level Change → Fake Shot → Snapdowns → Shoot
+│   │
+│   ├── Good Penetration
+│   │   ├── Head Up
+│   │   └── Hips Underneath
+│   │
+│   ├── Opponent Stays Tall
+│   │   └── Blast Through
+│   │
+│   ├── Opponent Sprawls Lightly
+│   │   ├── Turn Corner
+│   │   ├── Elevate Legs
+│   │   └── Finish
+│   │
+│   ├── Opponent Sprawls Heavily
+│   │   ├── Convert to Single
+│   │   └── Peak Out
+│   │
+│   ├── Opponent Sprawls and Stuffs Head
+│   │   ├── Convert to Single → Put Forehead Onto Crook of the Arm
+│   │   ├── Cut the Angle
+│   │   │   └── Plant Outside Foot → Turn Hips 90 Degrees → Drive Across Their Body
+│   │   ├── Crackdown Position
+│   │   └── Bail Out
+│   │       └── Release Leg(s) → Post on Hands
+│   │           ├── Circle to Stance
+│   │           └── Defend Front Headlock
+│   │
+│   └── Defending a Double Leg
+│       ├── Initial Shot Defense
+│       │   ├── Angle Sprawl → Stuff Head
+│       │   ├── Pull One Hand Off Leg
+│       │   │   └── Convert to Single Leg
+│       │   ├── Crotch Lock and Roll
+│       │   ├── Roll Over Shoulder Near Opponent's Head
+│       │   │   └── Roll Away and Scramble
+│       │   └── Lat / Chin Whip
+│       │
+│       └── Opponent Puts You on Your Butt
+│           └── Leg Sweep
+│               ├── Underhook / Overhook
+│               ├── Step Over Opponent's Leg
+│               ├── Hook Inside Other Leg
+│               └── Elevate and Roll
 │
-├── Good Penetration
-│   ├── Head Up
-│   └── Hips Underneath
+├── High-Crotch
+│   HIGH CROTCH
+│   │
+│   ├── Opponent Stays Upright
+│   │   └── Come Up → Double Finish
+│   │
+│   ├── Opponent Moves Leg Outside
+│   │   └── Convert to Single
+│   │
+│   ├── Opponent Squares Hips
+│   │   └── Run Corner
+│   │
+│   ├── Opponent Sprawls
+│   │   ├── Peak Out → Rear Position
+│   │   └── Crackdown
+│   │       ├── Shelf Leg
+│   │       ├── Cartwheel
+│   │       ├── Trap Arm and Roll to Back
+│   │       └── Head Hunt to Cradle
+│   │
+│   └── Defend Against High Crotch
+│       ├── Hip Pressure → Block Elbow → Push Head Away
+│       ├── Get Long → Circle → Step Over Near Leg → Get Behind
+│       ├── Sit the Corner → Step Toward Near Leg → Stay Tight to Upper Body → Sit to Near Hip → Scoot and Drag Thigh → Go Behind
+│       ├── If Cracked Down
+│       │   ├── Sit the Corner → Grab Hamstring + Tight Waist → Scoot and Step Over Leg → Look for a Cradle
+│       │   └── Both Hands Pull In Closest Leg → Step Over Leg for Go-Behind or Lock Cradle
+│       └── Sweep the Leg → Overhook / Underhook → Step Over Near Leg → Hook Under Far Leg → Elevate and Rotate
 │
-├── Opponent Stays Tall
-│   └── Blast Through
-│
-├── Opponent Sprawls Lightly
-│   ├── Turn Corner
-│   ├── Elevate Legs
-│   └── Finish
-│
-├── Opponent Sprawls Heavily
-│   ├── Convert to Single
-│   └── Peak Out
-│
-├── Opponent Sprawls and Stuffs Head
-│   ├── Convert to Single → Put Forehead Onto Crook of the Arm
-│   ├── Cut the Angle
-│   │   └── Plant Outside Foot → Turn Hips 90 Degrees → Drive Across Their Body
-│   ├── Crackdown Position
-│   └── Bail Out
-│       └── Release Leg(s) → Post on Hands
-│           ├── Circle to Stance
-│           └── Defend Front Headlock
-│
-└── Defending a Double Leg
-    ├── Initial Shot Defense
-    │   ├── Angle Sprawl → Stuff Head
-    │   ├── Pull One Hand Off Leg
-    │   │   └── Convert to Single Leg
-    │   ├── Crotch Lock and Roll
-    │   ├── Roll Over Shoulder Near Opponent's Head
-    │   │   └── Roll Away and Scramble
-    │   └── Lat / Chin Whip
+└── Single-Leg
+    SINGLE LEG CAPTURED
     │
-    └── Opponent Puts You on Your Butt
-        └── Leg Sweep
-            ├── Underhook / Overhook
-            ├── Step Over Opponent's Leg
-            ├── Hook Inside Other Leg
-            └── Elevate and Roll`,refs:[9,10,12,15,27]},
-{n:9,title:'High-Crotch',tree:`HIGH CROTCH
-│
-├── Opponent Stays Upright
-│   └── Come Up → Double Finish
-│
-├── Opponent Moves Leg Outside
-│   └── Convert to Single
-│
-├── Opponent Squares Hips
-│   └── Run Corner
-│
-├── Opponent Sprawls
-│   ├── Peak Out → Rear Position
-│   └── Crackdown
-│       ├── Shelf Leg
-│       ├── Cartwheel
-│       ├── Trap Arm and Roll to Back
-│       └── Head Hunt to Cradle
-│
-└── Defend Against High Crotch
-    ├── Hip Pressure → Block Elbow → Push Head Away
-    ├── Get Long → Circle → Step Over Near Leg → Get Behind
-    ├── Sit the Corner → Step Toward Near Leg → Stay Tight to Upper Body → Sit to Near Hip → Scoot and Drag Thigh → Go Behind
-    ├── If Cracked Down
-    │   ├── Sit the Corner → Grab Hamstring + Tight Waist → Scoot and Step Over Leg → Look for a Cradle
-    │   └── Both Hands Pull In Closest Leg → Step Over Leg for Go-Behind or Lock Cradle
-    └── Sweep the Leg → Overhook / Underhook → Step Over Near Leg → Hook Under Far Leg → Elevate and Rotate`,refs:[8,10,14,15,21]},
-{n:10,title:'Single-Leg',tree:`SINGLE LEG CAPTURED
-│
-├── Leg Stays Low
-│   ├── Run Corner
-│   ├── Shelf
-│   └── Cover
-│
-├── Leg Comes Up
-│   └── Shelf Leg
-│       ├── Opponent Hops → Far Ankle → Finish
-│       └── Boot Scoot → Finish
-│
-├── Opponent Whizzers
-│   ├── Head Up
-│   ├── Keep Leg
-│   └── Shin-Whizzer Battle
-│       ├── Shelf Leg
-│       │   └── Run Corner (Hip to Hip) → Pull Ankle to Lift Leg onto Quad → Secure Opposite Ankle → Finish Takedown
-│       ├── Limp Arm
-│       │   └── Turn Upper Body Away → Slide Arm Out of Whizzer → Cover Hips
-│       ├── If Pulled Up to Seatbelt Position
-│       │   ├── Rotate Opponent Around Your Body → Finish With Bear Hug → Finish With Head-Wrapped Half Nelson
-│       │   └── Knee Position → Use Leg to Block Opponent's Knee → Push Head Away → Step Over
-│       └── Reach Free Arm Behind Hamstring → Roll Through
-│
-├── Opponent Pushes Head Down
-│   ├── Recover Head Position
-│   ├── Peak-Out Opportunity
-│   └── Split the Middle (Iranian)
-│       └── Tripod and Knee Slide While Lifting Opponent Onto Your Back
-│
-└── Opponent Turns Hips Away
-    └── Turk
-        ├── Takedown
-        └── Immediate Near Fall`,refs:[14,15,21,25]},
+    ├── Leg Stays Low
+    │   ├── Run Corner
+    │   ├── Shelf
+    │   └── Cover
+    │
+    ├── Leg Comes Up
+    │   └── Shelf Leg
+    │       ├── Opponent Hops → Far Ankle → Finish
+    │       └── Boot Scoot → Finish
+    │
+    ├── Opponent Whizzers
+    │   ├── Head Up
+    │   ├── Keep Leg
+    │   └── Shin-Whizzer Battle
+    │       ├── Shelf Leg
+    │       │   └── Run Corner (Hip to Hip) → Pull Ankle to Lift Leg onto Quad → Secure Opposite Ankle → Finish Takedown
+    │       ├── Limp Arm
+    │       │   └── Turn Upper Body Away → Slide Arm Out of Whizzer → Cover Hips
+    │       ├── If Pulled Up to Seatbelt Position
+    │       │   ├── Rotate Opponent Around Your Body → Finish With Bear Hug → Finish With Head-Wrapped Half Nelson
+    │       │   └── Knee Position → Use Leg to Block Opponent's Knee → Push Head Away → Step Over
+    │       └── Reach Free Arm Behind Hamstring → Roll Through
+    │
+    ├── Opponent Pushes Head Down
+    │   ├── Recover Head Position
+    │   ├── Peak-Out Opportunity
+    │   └── Split the Middle (Iranian)
+    │       └── Tripod and Knee Slide While Lifting Opponent Onto Your Back
+    │
+    └── Opponent Turns Hips Away
+        └── Turk
+            ├── Takedown
+            └── Immediate Near Fall`,refs:[12, 14, 15, 21, 25, 27]},
 {n:11,title:'Low-Single',tree:`LOW SINGLE
 │
 ├── Secure Ankle / Heel
@@ -1344,6 +1351,188 @@ const bottomLegCradleGuide = {"n": 37, "title": "Bottom Leg Cradles and Counters
 sections.push(bottomLegCradleGuide);
 const cradleTree = sections.find(s=>s.n===21);
 cradleTree.refs = [...new Set([...(cradleTree.refs||[]),34,35])];
+const daveSchultzGuide = {
+  "n": 38,
+  "title": "Dave Schultz tips and secrets",
+  "video": "gZLBhsIqurI",
+  "videoTitle": "Dave Schultz’s Wrestling Seminar — first 25 minutes",
+  "refs": [
+    1,
+    3,
+    4,
+    6,
+    9,
+    12
+  ],
+  "entryLabel": "Drill / technique",
+  "intro": "First 25 minutes: spin pressure, front-headlock finishes and counters, snap-down setups, and positional hand fighting. Includes wrist-and-shoulder control as a separate drill.",
+  "note": "Paraphrased from the timestamped transcript with selected visual checks. Some drill names are descriptive; unclear details and brief previews are marked. Coverage ends at 25:00. Timestamps open the start of each section.",
+  "groups": [
+    {
+      "title": "Spin pressure and front-headlock finishes",
+      "rows": [
+        {
+          "time": "0:22",
+          "end": "3:40",
+          "name": "Pressure spin drill / go-behind",
+          "steps": "Drive your weight onto the partner; take a small outside step; shove the head/upper body past while jamming under the near arm; circle toward the hip.",
+          "coach": "Maintain pressure down and across. Standing up or lifting your weight off the opponent lets them raise an arm or attack your legs."
+        },
+        {
+          "time": "3:45",
+          "end": "4:27",
+          "name": "Front-headlock spin-behind",
+          "steps": "Lock hands with the head centered against your chest; keep arms short and the grip shallow; use elbow pressure to drive their arm down; move the head sideways, drive, release, and spin.",
+          "coach": "Compact head-and-arm control limits the duck-under and arm drag. Carry your weight into the opponent throughout the finish."
+        },
+        {
+          "time": "4:37",
+          "end": "5:53",
+          "name": "Front-headlock cross-up finish",
+          "steps": "With the partner holding your elbow, maintain shoulder pressure into the middle of their back; drive their arm toward the mat; walk them across their base until the head drops; spin behind.",
+          "coach": "Stay on your toes. Break their alignment with pressure before circling."
+        },
+        {
+          "time": "5:53",
+          "end": "7:40",
+          "name": "Ankle/leg finish with your arm trapped",
+          "steps": "Begin spinning; if they retain your elbow, stop before circling too far; catch an ankle or leg; lift while driving with your chest; quickly retract the trapped arm.",
+          "coach": "Avoid leaving both arms on the same side while one is trapped. Coordinate the lift, chest drive, and release. The coach corrects his ankle reference at 7:32; watch the demonstration."
+        },
+        {
+          "time": "7:44",
+          "end": "9:00",
+          "name": "Jam-and-release arm recovery",
+          "steps": "When your headlock arm is caught deep, jam forward with your chest to shift their weight back; move away and sharply retract to a shallow position; repeat if necessary, then spin.",
+          "coach": "Create the weight shift first. A slow, steady pull is easier to resist."
+        },
+        {
+          "time": "9:07",
+          "end": "11:10",
+          "name": "Front-headlock knee tap / knee pick",
+          "steps": "Attempt a spin to make them square up; pull their shoulder tightly to your chest; reach to the knee with your free arm; raise their upper body and drive through.",
+          "coach": "Close the opening beside their head to prevent an arm drag. Do not rotate your shoulders away during the tap."
+        },
+        {
+          "time": "11:11",
+          "end": "13:59",
+          "name": "Front-headlock shuck",
+          "steps": "Circle and let the opponent nearly square up; accelerate from the resulting angle with hip and elbow action; turn the hand palm/fist down as demonstrated; bring the arm low and attack behind.",
+          "coach": "Stay on your feet for drive and bring the arm down to protect your legs. At 11:39 he warns against shucking while the opponent has a two-handed grip on your arm."
+        },
+        {
+          "time": "14:10",
+          "end": "14:32",
+          "name": "Double-armpit control to slide-by / drag",
+          "steps": "Switch to hooks in both armpits; keep their head centered against your chest; post one side and slide or drag past the other.",
+          "coach": "Keep the head against your chest rather than down near your stomach. Use this alternative when the headlock arm keeps getting caught deep."
+        }
+      ]
+    },
+    {
+      "title": "Attacks as the opponent rises",
+      "rows": [
+        {
+          "time": "14:45",
+          "end": "15:57",
+          "name": "Leg hook against a rising opponent / tripod",
+          "steps": "As the partner stands or builds a tripod, hook an available leg; pull while driving your chest into the leg and pushing from your feet; transition to a high crotch if their head comes up.",
+          "coach": "Use a hook. Attack toward your high-crotch side so the follow-up position remains useful. A bunched opponent may offer a cradle."
+        },
+        {
+          "time": "16:08",
+          "end": "17:21",
+          "name": "Slide-by against a hand peel",
+          "steps": "As the opponent rises and peels your front-headlock hand, release early; transfer your hand to their armpit; push sideways and move into your attack.",
+          "coach": "React before they turn the corner and establish a two-on-one."
+        },
+        {
+          "time": "17:27",
+          "end": "18:22",
+          "name": "Front headlock to near-ankle attack",
+          "steps": "Draw attention to your hands; find the near ankle within reach; move their head up and away; release the head, lower your level, and attack the ankle/leg.",
+          "coach": "Choose a foot that is close and carrying weight so it is harder to withdraw."
+        },
+        {
+          "time": "18:30",
+          "end": "19:00",
+          "name": "Cross-leg attack variations — brief preview",
+          "steps": "The coach briefly demonstrates alternate entries under the head or arm, then a deeper reaching variation.",
+          "coach": "Limited explanation and unclear captions: review the demonstration for exact grips and sequence. This is a preview rather than a complete drill lesson."
+        }
+      ]
+    },
+    {
+      "title": "Snap-down setups and combinations",
+      "rows": [
+        {
+          "time": "19:17",
+          "end": "20:06",
+          "name": "Football carry snap to front headlock",
+          "steps": "Begin from an inside tie or collar tie; control the back of the head; snap it down and underneath into front-headlock position; tighten the hold and move immediately.",
+          "coach": "Make the hold compact through coordinated elbow and hand pressure. Continue into motion after capturing the head."
+        },
+        {
+          "time": "21:23",
+          "end": "22:03",
+          "name": "Underhook snap-down to front headlock",
+          "steps": "Establish an underhook and cup the shoulder; draw the opponent down and inward; keep your receiving arm near its working position; snap the head to the center of your chest.",
+          "coach": "Lower the head only enough to secure the front headlock. Avoid lifting your receiving arm and reaching for the head."
+        },
+        {
+          "time": "22:03",
+          "end": "22:42",
+          "name": "High-crotch / front-headlock combination",
+          "steps": "Threaten a high crotch; take the front headlock when they withdraw the leg. Reverse the setup: threaten the headlock, then attack a high crotch when they lift their head.",
+          "coach": "Link the attacks to the reaction: leg withdrawal opens the head attack; head elevation opens the leg attack."
+        },
+        {
+          "time": "22:42",
+          "end": "23:50",
+          "name": "Fake-to-snap drill — idiot principle",
+          "steps": "Read whether the opponent is open to a leg attack or snap-down; fake the other attack; take the opening created by their reaction; step the lead leg back during the snap.",
+          "coach": "If their legs are far back, fake a shot and snap. Generate pressure with your body and footwork. Applies to inside ties, underhooks, and open ties."
+        },
+        {
+          "time": "23:05",
+          "end": "23:38",
+          "name": "Wrist-and-shoulder control snap-down",
+          "steps": "1. Control the wrist and establish an inside tie at the upper arm/shoulder. 2. Fake a leg attack. 3. Step the lead leg backward. 4. Transfer body pressure through the inside-tie arm to snap them down.",
+          "coach": "Separate drill entry. The inside-tie arm supplies downward pressure; use your body and backward step rather than relying on the wrist pull. Descriptive name; the coach calls the controls a wrist and an inside tie."
+        }
+      ]
+    },
+    {
+      "title": "Positional hand fighting",
+      "rows": [
+        {
+          "time": "23:59",
+          "end": "25:00",
+          "name": "Positional hand-fighting drill — introduction",
+          "steps": "Face a partner in stance; work for inside arm and head position; establish useful ties while denying underhooks; move between control positions such as front headlock and two-on-one.",
+          "coach": "The explanation is less clear here. Two-minute rounds are mentioned at 24:55. This entry stops at 25:00; the drill continues beyond the reviewed segment."
+        }
+      ]
+    },
+    {
+      "title": "Additional discussion — discouraged counter",
+      "rows": [
+        {
+          "time": "20:06",
+          "end": "21:16",
+          "name": "Head-control counter and circular pull-down — discussion only",
+          "steps": "The coach discusses a head-control counter and circular pull-down, which he explicitly discourages. This entry preserves the video reference rather than prescribing a practice drill.",
+          "coach": "Kept separate from the drills because the coach discourages the action."
+        }
+      ]
+    }
+  ],
+  "tree": "Dave Schultz’s Wrestling Seminar — first 25 minutes\nFirst 25 minutes: spin pressure, front-headlock finishes and counters, snap-down setups, and positional hand fighting. Includes wrist-and-shoulder control as a separate drill.\nSpin pressure and front-headlock finishes\n0:22–3:40 Pressure spin drill / go-behind Drive your weight onto the partner; take a small outside step; shove the head/upper body past while jamming under the near arm; circle toward the hip. Maintain pressure down and across. Standing up or lifting your weight off the opponent lets them raise an arm or attack your legs.\n3:45–4:27 Front-headlock spin-behind Lock hands with the head centered against your chest; keep arms short and the grip shallow; use elbow pressure to drive their arm down; move the head sideways, drive, release, and spin. Compact head-and-arm control limits the duck-under and arm drag. Carry your weight into the opponent throughout the finish.\n4:37–5:53 Front-headlock cross-up finish With the partner holding your elbow, maintain shoulder pressure into the middle of their back; drive their arm toward the mat; walk them across their base until the head drops; spin behind. Stay on your toes. Break their alignment with pressure before circling.\n5:53–7:40 Ankle/leg finish with your arm trapped Begin spinning; if they retain your elbow, stop before circling too far; catch an ankle or leg; lift while driving with your chest; quickly retract the trapped arm. Avoid leaving both arms on the same side while one is trapped. Coordinate the lift, chest drive, and release. The coach corrects his ankle reference at 7:32; watch the demonstration.\n7:44–9:00 Jam-and-release arm recovery When your headlock arm is caught deep, jam forward with your chest to shift their weight back; move away and sharply retract to a shallow position; repeat if necessary, then spin. Create the weight shift first. A slow, steady pull is easier to resist.\n9:07–11:10 Front-headlock knee tap / knee pick Attempt a spin to make them square up; pull their shoulder tightly to your chest; reach to the knee with your free arm; raise their upper body and drive through. Close the opening beside their head to prevent an arm drag. Do not rotate your shoulders away during the tap.\n11:11–13:59 Front-headlock shuck Circle and let the opponent nearly square up; accelerate from the resulting angle with hip and elbow action; turn the hand palm/fist down as demonstrated; bring the arm low and attack behind. Stay on your feet for drive and bring the arm down to protect your legs. At 11:39 he warns against shucking while the opponent has a two-handed grip on your arm.\n14:10–14:32 Double-armpit control to slide-by / drag Switch to hooks in both armpits; keep their head centered against your chest; post one side and slide or drag past the other. Keep the head against your chest rather than down near your stomach. Use this alternative when the headlock arm keeps getting caught deep.\nAttacks as the opponent rises\n14:45–15:57 Leg hook against a rising opponent / tripod As the partner stands or builds a tripod, hook an available leg; pull while driving your chest into the leg and pushing from your feet; transition to a high crotch if their head comes up. Use a hook. Attack toward your high-crotch side so the follow-up position remains useful. A bunched opponent may offer a cradle.\n16:08–17:21 Slide-by against a hand peel As the opponent rises and peels your front-headlock hand, release early; transfer your hand to their armpit; push sideways and move into your attack. React before they turn the corner and establish a two-on-one.\n17:27–18:22 Front headlock to near-ankle attack Draw attention to your hands; find the near ankle within reach; move their head up and away; release the head, lower your level, and attack the ankle/leg. Choose a foot that is close and carrying weight so it is harder to withdraw.\n18:30–19:00 Cross-leg attack variations — brief preview The coach briefly demonstrates alternate entries under the head or arm, then a deeper reaching variation. Limited explanation and unclear captions: review the demonstration for exact grips and sequence. This is a preview rather than a complete drill lesson.\nSnap-down setups and combinations\n19:17–20:06 Football carry snap to front headlock Begin from an inside tie or collar tie; control the back of the head; snap it down and underneath into front-headlock position; tighten the hold and move immediately. Make the hold compact through coordinated elbow and hand pressure. Continue into motion after capturing the head.\n21:23–22:03 Underhook snap-down to front headlock Establish an underhook and cup the shoulder; draw the opponent down and inward; keep your receiving arm near its working position; snap the head to the center of your chest. Lower the head only enough to secure the front headlock. Avoid lifting your receiving arm and reaching for the head.\n22:03–22:42 High-crotch / front-headlock combination Threaten a high crotch; take the front headlock when they withdraw the leg. Reverse the setup: threaten the headlock, then attack a high crotch when they lift their head. Link the attacks to the reaction: leg withdrawal opens the head attack; head elevation opens the leg attack.\n22:42–23:50 Fake-to-snap drill — idiot principle Read whether the opponent is open to a leg attack or snap-down; fake the other attack; take the opening created by their reaction; step the lead leg back during the snap. If their legs are far back, fake a shot and snap. Generate pressure with your body and footwork. Applies to inside ties, underhooks, and open ties.\n23:05–23:38 Wrist-and-shoulder control snap-down 1. Control the wrist and establish an inside tie at the upper arm/shoulder. 2. Fake a leg attack. 3. Step the lead leg backward. 4. Transfer body pressure through the inside-tie arm to snap them down. Separate drill entry. The inside-tie arm supplies downward pressure; use your body and backward step rather than relying on the wrist pull. Descriptive name; the coach calls the controls a wrist and an inside tie.\nPositional hand fighting\n23:59–25:00 Positional hand-fighting drill — introduction Face a partner in stance; work for inside arm and head position; establish useful ties while denying underhooks; move between control positions such as front headlock and two-on-one. The explanation is less clear here. Two-minute rounds are mentioned at 24:55. This entry stops at 25:00; the drill continues beyond the reviewed segment.\nAdditional discussion — discouraged counter\n20:06–21:16 Head-control counter and circular pull-down — discussion only The coach discusses a head-control counter and circular pull-down, which he explicitly discourages. This entry preserves the video reference rather than prescribing a practice drill. Kept separate from the drills because the coach discourages the action."
+};
+sections.push(daveSchultzGuide);
+// Preserve links to the former High-Crotch and Single-Leg trees.
+function mergedTreeId(n){return [9,10].includes(Number(n))?8:Number(n)}
+sections.forEach(section=>{section.refs=[...new Set((section.refs||[]).map(mergedTreeId))].filter(n=>n!==section.n)});
 // Display numbers follow menu order; stable section IDs preserve saved links.
 sections.forEach((section,index)=>{section.displayNumber=index+1});
 const byNum = Object.fromEntries(sections.map(s=>[s.n,s]));
@@ -1823,7 +2012,7 @@ const treeAliases = [
   ['Spiral Ride',16],['Spiral ride',16],['Spiral',16],['Clearing Collar Ties',2],['Collar-Tie',2],['Collar Tie',2],['Collar tie',2],
   ['Shot Recovery',7],['Neutral Defense',13],['Peterson',23],
   ['Cow Catcher',29],['Pancake',29],['Lateral Drop',29],['Hip Toss',29],['Bear Hug',29],['Body Lock',29],['Osoto Gari',29],['Uchi Mata',29]
-].sort((a,b)=>b[0].length-a[0].length);
+].map(([label,n])=>[label,mergedTreeId(n)]).sort((a,b)=>b[0].length-a[0].length);
 
 function linkTreeKeywords(text,currentTree=null){
   let out=String(text).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
@@ -2014,7 +2203,7 @@ function renderCradleGuide(g){
     <p><a href="https://www.youtube.com/watch?v=${g.video}" target="_blank" rel="noopener noreferrer">Watch: ${escapeGuideText(g.videoTitle)} ↗</a></p>
     <div class="drill-note">${escapeGuideText(g.note || "Paraphrased coaching notes based on the spoken captions, not a verbatim transcript. Unclear details are marked. Use the linked demonstration for exact positioning; advanced rolls, lifts and inverted turns need direct coaching.")}</div>
     <div class="guide-jumps" aria-label="Guide topics">${g.groups.map((group,i)=>`<a href="#guide-${g.n}-${i}">${escapeGuideText(group.title)}</a>`).join('')}</div>
-    ${g.groups.map((group,i)=>`<div id="guide-${g.n}-${i}" class="guide-group"><h3>${escapeGuideText(group.title)}</h3><div class="guide-table-wrap"><table class="drill-table video-guide-table${g.moveList?' move-list':''}"><caption>${escapeGuideText(group.title)} — timestamps open the video at the instruction</caption><thead><tr><th scope="col">Time</th><th scope="col">${escapeGuideText(g.entryLabel || "Cradle / skill")}</th>${g.moveList?'':'<th scope="col">Steps</th><th scope="col">Coaching cues</th>'}</tr></thead><tbody>${group.rows.map(r=>`<tr><td><a href="${guideVideoLink(g,r.time)}" target="_blank" rel="noopener noreferrer" aria-label="Watch ${escapeGuideText(r.name)} at ${r.time}">${r.time} ↗</a></td><th scope="row">${escapeGuideText(r.name)}</th>${g.moveList?'':`<td>${escapeGuideText(r.steps)}</td><td>${escapeGuideText(r.coach)}</td>`}</tr>`).join('')}</tbody></table></div></div>`).join('')}`;
+    ${g.groups.map((group,i)=>`<div id="guide-${g.n}-${i}" class="guide-group"><h3>${escapeGuideText(group.title)}</h3><div class="guide-table-wrap"><table class="drill-table video-guide-table${g.moveList?' move-list':''}"><caption>${escapeGuideText(group.title)} — timestamps open the video at the instruction</caption><thead><tr><th scope="col">Time</th><th scope="col">${escapeGuideText(g.entryLabel || "Cradle / skill")}</th>${g.moveList?'':'<th scope="col">Steps</th><th scope="col">Coaching cues</th>'}</tr></thead><tbody>${group.rows.map(r=>`<tr><td><a href="${guideVideoLink(g,r.time)}" target="_blank" rel="noopener noreferrer" aria-label="Watch ${escapeGuideText(r.name)} at ${r.time}">${r.time}${r.end?`–${escapeGuideText(r.end)}`:""} ↗</a></td><th scope="row">${escapeGuideText(r.name)}</th>${g.moveList?'':`<td>${escapeGuideText(r.steps)}</td><td>${escapeGuideText(r.coach)}</td>`}</tr>`).join('')}</tbody></table></div></div>`).join('')}`;
 }
 
 sections.forEach((s,i)=>{
@@ -2052,6 +2241,9 @@ function setCurrentSelection(label){
 }
 
 function show(n,push=false){
+  const requestedTree=n;
+  n=mergedTreeId(n);
+  if(n!==Number(requestedTree) && !push)history.replaceState(null,'','#section-'+n);
   if(n>=25 && n<=27) n=29;
   if(!byNum[n]) n=1;
   if(/^#section-2[5-7]$/.test(location.hash) && !push) history.replaceState(null,'','#section-29');
@@ -2139,7 +2331,7 @@ document.querySelectorAll('.drill-table').forEach(table=>{
 applyReadingView(document.documentElement.dataset.view==='phone'?'phone':'monitor');
 
 window.addEventListener('popstate',()=>{
-  const guide=location.hash.match(/^#guide-(34|35|36|37)-/);
+  const guide=location.hash.match(/^#guide-(34|35|36|37|38)-/);
   if(guide){show(Number(guide[1]),false);document.querySelector(location.hash)?.scrollIntoView();return}
   if(location.hash==='#curriculum-core'){showCurriculum('core',false);return}
   const w=location.hash.match(/curriculum-week-(\d+)/);
@@ -2149,7 +2341,7 @@ window.addEventListener('popstate',()=>{
   const m=location.hash.match(/section-(\d+)/);
   show(m?Number(m[1]):1,false);
 });
-const initialGuide=location.hash.match(/^#guide-(34|35|36|37)-/);
+const initialGuide=location.hash.match(/^#guide-(34|35|36|37|38)-/);
 const initialWeek=location.hash.match(/curriculum-week-(\d+)/);
 const initialDrill=location.hash.match(/drill-level-(\d+)/);
 const initial=location.hash.match(/section-(\d+)/);
@@ -2161,3 +2353,4 @@ else show(initial?Number(initial[1]):1,false);
 </script>
 </body>
 </html>
+
