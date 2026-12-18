@@ -167,7 +167,7 @@ html[data-view="phone"] #collapse-button{display:none;right:max(14px,calc((100vw
     <button type="button" data-view-mode="monitor" aria-pressed="false">Monitor</button>
     <button type="button" data-view-mode="phone" aria-pressed="false">iPhone</button>
   </div></div>
-  <p>28 interconnected technique trees, six video guides, 15 drill/progression levels, and a 17-week season curriculum. Use the Drills and Progressions menu to open each level.</p>
+  <p>27 interconnected technique trees, six video guides, 15 drill/progression levels, and a 17-week season curriculum. Use the Drills and Progressions menu to open each level.</p>
 </header>
 <div class="layout">
 <nav id="nav">
@@ -468,60 +468,62 @@ const sections = [{n:1,title:'Neutral Position',tree:`GOOD STANCE + HEAD POSITIO
 │       │   └── Both Hands Pull In Closest Leg → Step Over Leg for Go-Behind or Lock Cradle
 │       └── Sweep the Leg → Overhook / Underhook → Step Over Near Leg → Hook Under Far Leg → Elevate and Rotate
 │
-└── Head inside Single-Leg
-    SINGLE LEG CAPTURED
+├── Head inside Single-Leg
+│   SINGLE LEG CAPTURED
+│   │
+│   ├── Leg Stays Low
+│   │   ├── Run Corner
+│   │   ├── Shelf
+│   │   └── Cover
+│   │
+│   ├── Leg Comes Up
+│   │   └── Shelf Leg
+│   │       ├── Opponent Hops → Far Ankle → Finish
+│   │       └── Boot Scoot → Finish
+│   │
+│   ├── Opponent Whizzers
+│   │   ├── Head Up
+│   │   ├── Keep Leg
+│   │   └── Shin-Whizzer Battle
+│   │       ├── Shelf Leg
+│   │       │   └── Run Corner (Hip to Hip) → Pull Ankle to Lift Leg onto Quad → Secure Opposite Ankle → Finish Takedown
+│   │       ├── Limp Arm
+│   │       │   └── Turn Upper Body Away → Slide Arm Out of Whizzer → Cover Hips
+│   │       ├── If Pulled Up to Seatbelt Position
+│   │       │   ├── Rotate Opponent Around Your Body → Finish With Bear Hug → Finish With Head-Wrapped Half Nelson
+│   │       │   └── Knee Position → Use Leg to Block Opponent's Knee → Push Head Away → Step Over
+│   │       └── Reach Free Arm Behind Hamstring → Roll Through
+│   │
+│   ├── Opponent Pushes Head Down
+│   │   ├── Recover Head Position
+│   │   ├── Peak-Out Opportunity
+│   │   └── Split the Middle (Iranian)
+│   │       └── Tripod and Knee Slide While Lifting Opponent Onto Your Back
+│   │
+│   └── Opponent Turns Hips Away
+│       └── Turk
+│           ├── Takedown
+│           └── Immediate Near Fall
+│
+└── Low-Single
+    LOW SINGLE
     │
-    ├── Leg Stays Low
-    │   ├── Run Corner
-    │   ├── Shelf
-    │   └── Cover
+    ├── Secure Ankle / Heel
     │
-    ├── Leg Comes Up
+    ├── Opponent Falls Toward Hip
+    │   ├── Cover Hips
     │   └── Shelf Leg
-    │       ├── Opponent Hops → Far Ankle → Finish
-    │       └── Boot Scoot → Finish
     │
-    ├── Opponent Whizzers
-    │   ├── Head Up
-    │   ├── Keep Leg
-    │   └── Shin-Whizzer Battle
-    │       ├── Shelf Leg
-    │       │   └── Run Corner (Hip to Hip) → Pull Ankle to Lift Leg onto Quad → Secure Opposite Ankle → Finish Takedown
-    │       ├── Limp Arm
-    │       │   └── Turn Upper Body Away → Slide Arm Out of Whizzer → Cover Hips
-    │       ├── If Pulled Up to Seatbelt Position
-    │       │   ├── Rotate Opponent Around Your Body → Finish With Bear Hug → Finish With Head-Wrapped Half Nelson
-    │       │   └── Knee Position → Use Leg to Block Opponent's Knee → Push Head Away → Step Over
-    │       └── Reach Free Arm Behind Hamstring → Roll Through
+    ├── Opponent Turns Away
+    │   └── Turk
     │
-    ├── Opponent Pushes Head Down
-    │   ├── Recover Head Position
-    │   ├── Peak-Out Opportunity
-    │   └── Split the Middle (Iranian)
-    │       └── Tripod and Knee Slide While Lifting Opponent Onto Your Back
+    ├── Opponent Stays Upright
+    │   └── Climb Leg
+    │       └── Single-Leg Tree
     │
-    └── Opponent Turns Hips Away
-        └── Turk
-            ├── Takedown
-            └── Immediate Near Fall`,refs:[12, 14, 15, 21, 25, 27]},
-{n:11,title:'Low-Single',tree:`LOW SINGLE
-│
-├── Secure Ankle / Heel
-│
-├── Opponent Falls Toward Hip
-│   ├── Cover Hips
-│   └── Shelf Leg
-│
-├── Opponent Turns Away
-│   └── Turk
-│
-├── Opponent Stays Upright
-│   └── Climb Leg
-│       └── Single-Leg Tree
-│
-└── Opponent Sprawls
-    ├── Maintain Head Position
-    └── Come Out Rear / Side`,refs:[10,15]},
+    └── Opponent Sprawls
+        ├── Maintain Head Position
+        └── Come Out Rear / Side`,refs:[12,14,15,21,25,27]},
 {n:12,title:'Front-Headlock',tree:`FRONT HEADLOCK
 ├── Chin + Arm
 └── Head in Hole
@@ -2040,8 +2042,14 @@ const jaggersCradlesGuide = {
 sections.push(jaggersCradlesGuide);
 sections.find(s=>s.n===21).refs.push(39);
 // Preserve links to the former High-Crotch and Single-Leg trees.
-function mergedTreeId(n){return [9,10].includes(Number(n))?8:Number(n)}
+function mergedTreeId(n){return [9,10,11].includes(Number(n))?8:Number(n)}
 sections.forEach(section=>{section.refs=[...new Set((section.refs||[]).map(mergedTreeId))].filter(n=>n!==section.n)});
+// Keep cradle technique and video trees together while retaining stable section IDs.
+const cradleSectionIds = [21,34,35,37,39];
+const cradleSections = cradleSectionIds.map(n=>sections.find(s=>s.n===n)).filter(Boolean);
+const cradleMenuIndex = sections.findIndex(s=>s.n===21);
+for(let i=sections.length-1;i>=0;i--){if(cradleSectionIds.includes(sections[i].n))sections.splice(i,1)}
+sections.splice(cradleMenuIndex,0,...cradleSections);
 // Display numbers follow menu order; stable section IDs preserve saved links.
 sections.forEach((section,index)=>{section.displayNumber=index+1});
 const byNum = Object.fromEntries(sections.map(s=>[s.n,s]));
